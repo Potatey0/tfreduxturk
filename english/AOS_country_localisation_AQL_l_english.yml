@@ -1,0 +1,53 @@
+﻿l_english:
+
+ #Focuses
+ #-Civil War
+ #-Unification
+
+ #Ideas
+ AQL_gold_and_guns_economy: "Gold & Guns Economy"
+ AQL_the_utmost_professional: "The Utmost Professional"
+ AQL_the_eagles_directive: "The Eagles Directive"
+ AQL_state_of_mercenaries: "State of Mercenaries"
+ AQL_mercenary_state: "Mercenary State"
+ #Decision Categories
+
+ #Missions
+
+ #Decisions
+
+ #BOP
+ 
+ #Country Flag
+ 
+ #Tooltips
+
+ #Faction
+ 
+ #Parties
+ AQL_national_socialist_party: "§ROUTLAWED§!"
+ AQL_national_socialist_party_long: "§ROUTLAWED§!"
+ AQL_fascist_party: "§ROUTLAWED§!"
+ AQL_fascist_party_long: "§ROUTLAWED§!"
+ AQL_nationalist_party: "DM"
+ AQL_nationalist_party_long: "Military Division"
+ AQL_authoritarian_democrat_party: "CA"
+ AQL_authoritarian_democrat_party_long: "Board of Directors"
+ AQL_conservative_party: "§RSUSPENDED§!"
+ AQL_conservative_party_long: "§RSUSPENDED§!"
+ AQL_market_liberal_party: "§RSUSPENDED§!"
+ AQL_market_liberal_party_long: "§RSUSPENDED§!"
+ AQL_social_liberal_party: "§RSUSPENDED§!"
+ AQL_social_liberal_party_long: "§RSUSPENDED§!"
+ AQL_social_democrat_party: "§RSUSPENDED§!"
+ AQL_social_democrat_party_long: "§RSUSPENDED§!"
+ AQL_libertarian_socialist_party: "§ROUTLAWED§!"
+ AQL_libertarian_socialist_party_long: "§ROUTLAWED§!"
+ AQL_communist_party: "§ROUTLAWED§!"
+ AQL_communist_party_long: "§ROUTLAWED§!"
+ AQL_totalitarian_socialist_party: "§ROUTLAWED§!"
+ AQL_totalitarian_socialist_party_long: "§ROUTLAWED§!"
+
+ #Country
+ #Summary
+ #Events
