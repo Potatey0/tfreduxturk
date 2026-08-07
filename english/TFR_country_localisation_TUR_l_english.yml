@@ -1,0 +1,225 @@
+﻿l_english:
+ #Leaders
+ #Focuses
+ #Ideas
+ TUR_political_cronyism_idea: "Political Cronyism"
+ TUR_kurdish_insurgency_idea: "Kurdish Insurgency"
+ TUR_disjointed_diplomacy_idea: "Disjointed Diplomacy"
+ TUR_currency_crisis_idea: "Currency Crisis"
+ TUR_turkish_nationalism_idea: "Turkish Nationalism"
+ #Ideology
+ TUR_erdoganism: "Erdoğanism"
+ TUR_kemalism_authdem: "Kemalism"
+ TUR_kemalism_con: "Conservative Kemalism"
+ TUR_kemalism_soclib: "Liberal Kemalism"
+ TUR_kemalism_socdem: "Progressive Kemalism"
+ TUR_kemalism_authsoc: "Ulusalism"
+ #Missions
+ #Decision Categories
+ #Decisions
+ #Country Flag
+ #Tooltips
+ #Faction
+ #Parties
+ TUR_national_socialist_party: "Genç Atsızlar"
+ TUR_national_socialist_party_long: "Atsız Youth"
+ TUR_fascist_party: "Bozkurtlar"
+ TUR_fascist_party_long: "Grey Wolves"
+ TUR_authoritarian_democrat_party: "AKP"
+ TUR_authoritarian_democrat_party_long: "Adalet ve Kalkınma Partisi"
+ TUR_nationalist_party: "MHP"
+ TUR_nationalist_party_long: "Milliyetçi Hareket Partisi"
+ TUR_conservative_party: "IP"
+ TUR_conservative_party_long: "İYİ Parti"
+ TUR_market_liberal_party: "DEVA"
+ TUR_market_liberal_party_long: "Demokrasi ve Atılım Partisi"
+ TUR_social_liberal_party: "LDP"
+ TUR_social_liberal_party_long: "Liberal Demokrat Parti"
+ TUR_social_democrat_party: "CHP"
+ TUR_social_democrat_party_long: "Cumhuriyet Halk Partisi"
+ TUR_libertarian_socialist_party: "HDP"
+ TUR_libertarian_socialist_party_long: "Halkların Demokratik Partisi"
+ TUR_communist_party: "TKP"
+ TUR_communist_party_long: "Türkiye Komünist Partisi"
+ TUR_totalitarian_socialist_party: "DHKP-C"
+ TUR_totalitarian_socialist_party_long: "Devrimci Halk Kurtuluş Partisi-Cephesi"
+ PKK_nationalist_party: "TAK"
+ PKK_nationalist_party_long: "Teyrêbazên Azadiya Kurdistan"
+ PKK_authoritarian_democrat_party: "PDK/Bakur"
+ PKK_authoritarian_democrat_party_long: "Partiya Demokrat a Kurdistan/Bakur"
+ PKK_social_democrat_party: "PKK"
+ PKK_social_democrat_party_long: "Partiya Karkerên Kurdistanê"
+ PKK_libertarian_socialist_party: "PKK"
+ PKK_libertarian_socialist_party_long: "Partiya Karkerên Kurdistanê"
+ PKK_communist_party: "HBDH"
+ PKK_communist_party_long: "Halkların Birleşik Devrim Hareketi"
+ TUR_vatan_party: "Vatan Partisi"
+ TUR_victory_party: "Zafer Partisi"
+ #Country
+ #Events
+ turkey.2.t: "The [TUR.GetName] Leaves NATO"
+ turkey.2.d: "Following a bitterly contested election - one narrowly secured by President Erdogan - allegations of foreign interference have taken center stage.Standing before a sea of AKP supporters draped in red and white, Erdogan delivered a scathing rebuke of the North Atlantic Treaty Organization, accusing several member states - specifically [GER.GetNameDef] - of \"undermining Turkish sovereignty\" and attempting to sway the vote in favor of the opposition.\n\n\"They tried to decide for our people. They failed,\" he thundered.\n\nIn his fiery address, Erdogan declared NATO a \"defunct and de-facto dead organization,\" citing the absence of American leadership as the final nail in its coffin. \"We no longer serve a purpose in an alliance that cannot protect its own unity,\" he proclaimed, to thunderous applause. He then pledged to begin the formal proceedings to withdraw [TUR.GetNameDef] from NATO, sending shockwaves across Europe and the broader international community.\n\nWith this dramatic turn, Turkey - once a cornerstone of NATO's southern flank - now sets out on a new path, one that is defined by Erdogan's rising sovereignism and regional ambition. What follows may well reshape the balance of power across the Eastern Mediterranean and beyond, at a time when tensions between Europe and Russia grow ever more volatile."
+ turkey.2.a: "Is he serious?"
+ turkey.3.t: "Erdogan Re-elected in Turkey"
+ turkey.3.d: "Damn it, he found out we were trying to sack him and now he's leaving NATO!"
+ turkey.3.a: "Scheiße!"
+ turkey.4.t: "Kemal Kilicdaroglu Elected in Turkey"
+ turkey.4.d: "Thankfully, our very democratic incursion into Turkish internal affairs has paid off! Waiting for the Kemalist subideology."
+ turkey.4.a: "No country is free unless it is democratic."
+
+ ###EUROPEAN WAR STUFF LOC
+ 
+ 
+ ###focus
+ 
+ TUR_doguperincek_1eurowar:0 "Raise the Red Banners"
+ TUR_sinanogan_1eurowar:0 "The Wolfs Return to Europe"
+ TUR_request_russian_garrisons_sinan:0 "Request Command Over Russian Garrisons"
+ TUR_improve_air_defense_sinan:0 "Lease Russian Air Defense Systems"
+ TUR_bulgaria_invasion_sinan:0 "Avenge the Victims of the Revival Process"
+ TUR_greek_invasion_sinan:0 "Save the Thracian Turks"
+ TUR_balkan_invasion_sinan:0 "Reconquest of the Balkans"
+ TUR_request_russian_garrisons_vatan:0 "Request Command Over Russian Garrisons"
+ TUR_improve_air_defense_vatan:0 "Lease Russian Air Defense Systems"
+ TUR_bulgaria_invasion_vatan:0 "Reverse the Revival Process"
+ TUR_greek_invasion_vatan:0 "Liberate the Thracian Turks"
+ TUR_balkan_invasion_vatan:0 "Liberation of the Balkans"
+
+
+ 
+ TUR_greece_attack_operation_decision:0 "[greece_operation_name_tt]"
+ TUR_bulgaria_attack_operation_decision:0 "[bulgaria_operation_name_tt]"
+ TUR_balkan_attack_operation_decision:0 "[balkan_operation_name_tt]"
+ TUR_attack_greece_modifier:0 "[greece_operation_name_tt]"
+ TUR_attack_bulgaria_modifier:0 "[bulgaria_operation_name_tt]"
+ TUR_balkan_offensive_russian_idea:0 "[balkan_operation_name_tt]"
+ 
+ 
+ greece_operation_name_sinan_tt:0 "§YOPERATION§!: BOZKURT"
+ greece_operation_name_vatan_tt:0 "§YOPERATION§!: İSTİKLAL"
+ 
+ bulgaria_operation_name_sinan_tt:0 "§YOPERATION§!: NAİM"
+ bulgaria_operation_name_vatan_tt:0 "§YOPERATION§!: İNTİKAM"
+ 
+ balkan_operation_name_sinan_tt:0 "§YOPERATION§!: ATTİLA"
+ balkan_operation_name_vatan_tt:0 "§YOPERATION§!: NÂZIM"
+ 
+ TUR_deploy_russian_garrison_tt:0 "§C2 Russian Garrison Divisions from Syria and Armenia will be put under the command of the Turkish Armed Forces.§!\n\n"
+ TUR_deploy_russian_airdef_systems_tt:0 "§C2 Russian Air Defense brigades will be deployed.§!\n\n"
+ 
+ 
+ tureurowar.1.t: "Caucasus Front Status Report - [GetDateText]"
+
+ tureurowar.1.d: "\n\n\n                       £GFX_TUR_nato_tsk_icon   \n\n\n\n\n(TURKISH DEFENSE MINISTER NAME)\n\nNATO High Command has been informed that the main bulk of the Turkish Armed Forces will be committed to the Caucasian Front. Due to the heavy logistical and manpower demands of the European Frontline, NATO will only be able to provide substantial support to the Caucasus during major Turkish military operations. Outside of such operations, NATO assistance will remain limited.\n\nHigh Command has full confidence in the Turkish Armed Forces' ability to conduct successful operations in the region. However, continuous situation reports from the Caucasus will be required to assess operational effectiveness and determine whether additional NATO resources must be deployed.\n\nShould NATO be forced to establish an independent Caucasus command due to operational difficulties, Turkish control over the theater will be reduced, and NATO funding and military support to Turkey will be reduced significantly.\n\nWe have full faith in the Turkish Armed Forces' ability to defeat the [SOV.GetFactionName] forces.\n\nNATO High Command"
+
+ tureurowar.1.a: "We must commit."
+
+ tureurowar.2.t: "Caucasus Front Status Report - [GetDateText]"
+
+ tureurowar.2.d: "\n\n\n                       £GFX_TUR_nato_tsk_icon   \n\n\n\n\n(TURKISH DEFENSE MINISTER NAME)\n\nNATO High Command is pleased to see the progress of the Turkish Armed Forces against the [SOV.GetFactionName] forces. Despite limited NATO Support, the Turkish Military has proven its ability to conduct successful operations on their own. \n\nNATO material support will continue, however, due to the situation in Europe support will still be limited, as it was beforehand.  \n\nNATO High Command"
+
+ tureurowar.2.a: "Great."
+ 
+ tureurowar.3.t: "Caucasus Front Status Report - [GetDateText]"
+
+ tureurowar.3.d: "\n\n\n                       £GFX_TUR_nato_tsk_icon   \n\n\n\n\n(TURKISH DEFENSE MINISTER NAME)\n\nNATO High Command has been informed about the lack of process and Turkish commitment in the Caucasian front. As a result, an independent Caucasus task force will be formed under the direct command of NATO. The material support to the [TUR.GetName] will be cut drastically in order to support the new task force.  \n\nNATO High Command"
+
+ tureurowar.3.a: "Uh oh."
+ 
+ tureurowar.4.t: "Fate of the Ukrainian Units"
+ 
+ tureurowar.4.d: "The war in Europe has ended, which raises the question of the fate of the Ukrainian brigades. Formed from shattered remnants and reorganized under Turkish command during the conflict, the Turkish army has gotten somewhat used to the combat-effectiveness of these units. With the end of the war, the Grand National Assembly and the Military High Command have to decide the future of the Ukrainian units."
+ 
+ tureurowar.5.t: "Fate of the Ukrainian Units"
+ 
+ tureurowar.5.d: "The war in Europe has ended, which raises the question of the fate of the Ukrainian brigades. Formed from shattered remnants and reorganized under Turkish command during the conflict, the Turkish army has gotten somewhat used to the combat-effectiveness of these units. With the end of the war, the Grand National Assembly and the Military High Command have to decide the future of the Ukrainian units."
+ 
+ tureurowar.4.a: "Return them to Ukraine."
+ 
+ tureurowar.4.b: "Keep those that are willing to stay."
+
+ TFX_turkey.36.a: "Focus on the European Front!"
+ TFX_turkey.36.b: "Focus on the Caucasian Front!"
+ 
+ TUR_caucasus_status_report:0 "Caucasus Status Report"
+
+
+ TUR_nato_report_tt:0 "\n§YIn order to confirm our commitment to the European War, NATO expects one of four conditions to be fulfilled:§!\n\n [baku_yerevan_control_tooltip_color]\n [georgia_yerevan_control_tooltip_color]\n [turkish_casualty_counter_own_color] \n [turkish_casualty_counter_rus_color] \n\n [turkish_nato_status_report_success_thing] \n "
+ TUR_baku_yerevan_controlled:0 "§G--[TUR.GetName] controls Baku and Yerevan.§!"
+ TUR_baku_yerevan_not_controlled:0 "§R--[TUR.GetName] controls Baku and Yerevan.§!"
+ TUR_georgia_yerevan_controlled:0 "§G--[TUR.GetName] controls Tbilisi and Yerevan.§!"
+ TUR_georgia_yerevan_not_controlled:0 "§R--[TUR.GetName] controls Tbilisi and Yerevan.§!"
+ TUR_enough_casualties_tt:0 "§G--[TUR.GetName] has suffered 35 thousand casualties.§!"
+ TUR_not_enough_casualties_tt:0 "§R--[TUR.GetName] has suffered 35 thousand casualties.§!"
+ TUR_enough_casualties_rus_tt:0 "§G--[TUR.GetName] has dealt 50 thousand casualties to [SOV.GetName].§!"
+ TUR_not_enough_casualties_rus_tt:0 "§R--[TUR.GetName] has dealt 50 thousand casualties to the [SOV.GetName].§!"
+ TUR_nato_report_will_be_successful_tt:0 "§CWe expect NATO High Command to react positively to the status report.§!"
+ TUR_nato_report_will_be_bad_tt:0 "§AWe expect NATO High Command to react negatively to the status report.§!"
+ azerbaijan_volunteers_division_number_tt:0 "§YWe have trained as many Azerbaijani volunteers as possible.§! §R\n -Maximum: 3 \n -Currently: [?azerbaijani_volunteer_div_number]§!"
+ recruit_azerbaijani_volunteer_tt:0 "§GWe will train a division consisting of Azerbaijani volunteers.§!"
+ TUR_NATO_war_category:0 "The European War"
+ TUR_NATO_war_category_desc:0 "\n\n\n\n\n£GFX_SOV_NATO_war_category\n\n\n\n\n\n\n\nyou get the gist, russians are invading\n\n§RPRIMARY TARGETS§!:\n\n§YSEVASTOPOL§!: [GLOBAL.get_sevastopol_nato_status]\n§YMINSK§!: [GLOBAL.get_minsk_nato_status]\n§YST PETERESBURG§!: [GLOBAL.get_petersburg_nato_status]\n§YROSTOV-ON-DON§!: [GLOBAL.get_rostov_nato_status]\n\n§RSECONDARY TARGETS§!\n\n§YKALININGRAD§!: [GLOBAL.get_kaliningrad_nato_status]\n§YBELGOROD§!: [GLOBAL.get_belgorod_nato_status]\n§YVOLGOGRAD§!: [GLOBAL.get_volgograd_nato_status]\n§YNOVGOROD§!: [GLOBAL.get_novgorod_nato_status]\n§YDONETSK§!: [GLOBAL.get_donetsk_nato_status]\n§YLUHANSK§!: [GLOBAL.get_luhansk_nato_status]\n\n§GALLIED CITIES§!\n\n§YKYIV§!: [GLOBAL.get_kiev_nato_status]\n§YODESSA§!: [GLOBAL.get_odessa_nato_status]\n§YTALLINN§!: [GLOBAL.get_tallinn_nato_status]\n§YVILNIUS§!: [GLOBAL.get_vilnius_nato_status]\n§YWARSAW§!: [GLOBAL.get_warsaw_nato_status]\n§YBUDAPEST§!: [GLOBAL.get_budapest_nato_status]\n§YBUCHAREST§!: [GLOBAL.get_bucharest_nato_status] \n\n§YLIBERATION OF THE CAUCASUS§!: \n§5TBILISI§!: [GLOBAL.get_TUR_tbilisi_nato_status] \n§5BAKU§!: [GLOBAL.get_TUR_baku_nato_status] \n§5YEREVAN§!: [GLOBAL.get_TUR_yerevan_nato_status]"
+ 
+ TUR_deploy_mountaineer_divisions_1ew_tt:0 "§C3 Veteran Mountain Commando Divisions will be deployed close to the Caucasian Frontline.§!\n\n"
+ TUR_deploy_marine_divisions_1ew_tt:0 "§C3 Veteran Naval Infantry Divisions will be deployed.§!\n\n"
+ TUR_send_planes_to_ukraine_tt:0 "§GA total sum of 150 Aircraft will be sent to§! [UKR.GetFlag]§YUkraine§! §Gthrough the combined donations of all NATO members.§!§C\n-- 100 F-16 Fighter Jets\n-- 50 F-4E CAS Jets§!\n\n"
+ 
+ TUR_russian_ports_raided_tooltip_1ew:0 "§GRussian ports in the Black Sea will be raided, damaging the ships that are in port.§!\n\n"
+ TUR_black_sea_raid_spirit:0 "The Black Sea Raid"
+ TUR_crimea_naval_landing_operation_decision:0 "§YOPERATION§!: FATİH"
+ TUR_crimea_operation_spirit_idea:0 "§YOPERATION§!: FATİH"
+ 
+ TUR_reorganize_ukrainians_timer:0 "Reorganisation of Ukrainian Units"
+ TUR_ukrainian_units_reorg_tt:0 "§GShattered, unorganised Ukrainian land force formations will be reorganised, forming them into new brigades under the temporary command of the Turkish Armed Forces.§!\n\n §C[?TUR_ukrainians_reorganized_amount] reorganised Ukrainian brigades will be deployed in Ankara in the next wave.§!\n\n§YWill be removed once 10 Ukrainian divisions have been reorganised.§!\n\n"
+ tur_operation_empty_tooltip:0 "\n\n"
+ TUR_doing_operations_currently_flag:0 "Currently Conducting Operations"
+ TUR_remove_ukrainian_divs_tooltip:0 "§YEvery reorganised Ukrainian brigade will be removed along with their templates.§!"
+ TUR_remove_ukrainian_divs_tooltip_2:0 "§YEvery reorganised Ukrainian brigade will be removed along with their templates.§!\n\n§CSome of the Ukrainian units that don't want to return to Ukraine will be formed into Turkish-Ukrainian joint brigades.§!"
+ TUR_balkan_command_tooltip_thing:0 "§CEvery Balkan country that is in the NATO will receive this effect.§!"
+ 
+ TUR_armenia_attack_operation_decision:0 "§YOPERATION§!: KARABEKİR"
+ TUR_baku_attack_operation_decision:0 "§YOPERATION§!: ENVER"
+ TUR_georgia_attack_operation_decision:0 "§YOPERATION§!: BATUM"
+ TUR_mountains_attack_operation_decision:0 "Liberate the Caucasus Mountains"
+ TUR_raise_azerbaijani_volunteers:0 "Train Azerbaijani Volunteers"
+ 
+ TUR_operation_armenia_idea:0 "Yerevan Offensive"
+ TUR_operation_azerbaijan_idea:0 "Baku Offensive"
+ TUR_operation_georgia_idea:0 "Batumi Offensive"
+ TUR_operation_mounts_idea:0 "Crossing the Mountains"
+ TUR_nato_report_unsuccessful:0 "Unsuccesful NATO Report"
+ TUR_nato_caucasian_task_force:0 "Caucasian Task Force"
+ TUR_operation_take_crimea_timer:0 "Secure Crimea"
+ 
+ TUR_slow_russian_advance:0 "Slow the Russian Advance"
+ TUR_slow_the_russians:0 "Hold the Dnieper"
+ TUR_second_pruth_river_campaign:0 "§YOPERATION§!: 3. AHMED"
+ TUR_second_pruth_campaign_idea:0 "Second Pruth River Campaign"
+ TUR_unified_nato_balkan_command:0 "NATO Balkan Command"
+ 
+ ATA_nato_caucasus_force: "NATO Caucasian Force"
+ ATA_nato_caucasus_force_ADJ: "CFOR"
+ ATA_nato_caucasus_force_DEF: "NATO Task Force in the Caucasus Region"
+ 
+ TUR_caucasian_front:0 "The Caucasian Front"
+ TUR_never_another_sarikamis:0 "Never Another Sarıkamış"
+ TUR_azerbaijan_partisans:0 "Contact Azerbaijani Insurgents"
+ TUR_attack_armenia:0 "§YOPERATION§!: KARABEKİR"
+ TUR_hello_biden_we_need_five_billion_rockets:0 "Focus on Europe"
+ TUR_bolster_ukrainian_airforce:0 "Bolster the Ukrainian Airforce"
+ TUR_reorganize_ukrainian_units:0 "Reorganize Ukrainian Units"
+ TUR_second_pruth_campaign:0 "Second Pruth Campaign"
+ TUR_coordinate_balkan_defense:0 "Coordinate Balkan Defense Efforts"
+ TUR_across_the_dnieper:0 "Across The Dnieper"
+ TUR_black_sea_raid:0 "Black Sea Raid"
+ TUR_crimea_operation:0 "§YOPERATION§!: FATİH"
+ TUR_georgia_focus:0 "Retake Batumi"
+ TUR_azerbaijan_focus:0 "Liberate Azerbaijan"
+ TUR_crossing_the_caucasus:0 "Crossing the Caucasus"
+ 
+ ###ideas/modifiers
+ TUR_caucasia_stalemate:0 "Caucasian Stalemate"
+ TUR_advanced_winter_logistics:0 "Advanced Winter Logistics"
+ 
+ 
+ 

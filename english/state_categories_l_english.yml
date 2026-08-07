@@ -1,0 +1,25 @@
+﻿l_english:
+ urbanize_category: "Urbanisation"
+ urbanize_category_desc: "Raise industrial development in a state to reduce the drawbacks of its industrialisation tier."
+ urbanize_hide: "Collapse Urbanisation Decisions"
+ urbanize_hide_desc: "Hide the urbanisation decisions to declutter the panel."
+ urbanize_show: "Expand Urbanisation Decisions"
+ urbanize_show_desc: "Show the urbanisation decisions for every owned state."
+ megalopolis_industry_dynamic_modifier: "Highly Industrialised Megalopolis"
+ metropolis_industry_dynamic_modifier: "Heavily Industrialised Metropolis"
+ large_city_industry_dynamic_modifier: "Industrialised Large City"
+ city_industry_dynamic_modifier: "Industrialised City"
+ large_town_industry_dynamic_modifier: "Lightly Industrialised Town"
+ town_industry_dynamic_modifier: "Minimally Industrialised Town"
+ rural_industry_dynamic_modifier: "Agrarian Countryside"
+ pastoral_industry_dynamic_modifier: "Pre-Industrial Region"
+ wasteland_industry_dynamic_modifier: "Unindustrialised Wasteland"
+ 
+ urbanize_target: "§Y[FROM.GetName]§! Urbanisation Project"
+ urbanize_target_tt: "§g§GRaising§! §Y$industry_development$§! can §Greduce§! the §Rside effects§! of $DECISION_TT$$urbanize_target$§!"
+  
+ urbanize_target_own: "£territorial_expansion_texticon §Y$AREA0$$AREA1$$AREA2$$AREA3$ region§! $own_and_control$"
+ 
+ refresh_category: "Refresh State Modifiers"
+ refresh_decision: "Refresh modifiers related to state categories"
+ refresh_decision_tt: "§RWarning:§! Your game speed will decrease slightly while this runs."

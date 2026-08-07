@@ -1,0 +1,182 @@
+﻿l_english:
+ 
+##############################################################
+### Decision categories
+##############################################################
+
+MCW_cartel_war: "The Cartel War"
+
+##############################################################
+### Decisions
+##############################################################
+
+MCW_generic_war_industry_conversion: "Fuel up the War Machine"
+MCW_embrace_cartel_warfare: "Adapt to the Cartel Type of Warfare"
+MCW_unleash_our_fury: "Unleash our Fury"
+MCW_unify_chiapas: "Unify Chiapas"
+MEX_unify_sonora: "Unify Sonora"
+
+MEX_consolidate_the_valley: "Consolidate the Valley"
+MEX_consolidate_the_valley_desc: "Once, we have defeated the CJNG and others Cartel forces we should start the process of reclaiming our Homeland Again"
+MEX_intervene_in_the_north: "Intervene in the North"
+MEX_consolidate_the_north: "Reaffirm our Authority in the North"
+
+
+##############################################################
+### Missions
+##############################################################
+MEX_cjng_cells_in_veracruz_mission: "CJNG Cells infoltrating into Veracruz"
+
+##############################################################
+### IDEAS and shit
+##############################################################
+
+ZAP_revolutionary_army_tfx: "Revolutionary Army"
+ZAP_revolutionary_army_tfx_desc: "\"PEOPLE OF MEXICO: We, upright and free men and women, are aware that the war we declare is a last resort, but a just one. Dictators have been waging an undeclared genocidal war against our people for many years, and therefore we ask for your decisive participation in supporting this plan of the Mexican people who are fighting for work, land, housing, food, health, education, independence, freedom, democracy, justice, and peace. We declare that we will not cease fighting until we achieve the fulfillment of these basic demands of our people, forming a free and democratic government for our country.\" - First Declaration of the Lacandon Jungle. "
+ZAP_zapatistas_volunteer_corps: "Zapatista Volunteer Corps"
+
+SIN_generic_narco_empire_tfx: "Narco Empire"
+SIN_generic_narco_empire_tfx_desc: "Plata o Plomo?"
+SIN_el_chapito: "El Chapito"
+SIN_el_chapito_desc: "It's all over. The Sinaloa Cartel has managed to secure control over all of Mexico, after decades of warfare. Ovidio Guzman Lopez is now the undisputed leader of Mexico, acting as a powerful warlord. The country has become a narcostate, in which the cartels now directly take control of the government. The neighbouring countries are suffering the effects of this state of affairs: several drug epidemics in neighbouring territories, existing before the war as a result of Mexico's drug problem, are now near apocalyptic levels. The war on drugs in Mexico has been lost."
+
+CDJ_el_mencho_tfx: "El Mencho"
+CDJ_el_mencho_tfx_desc: "Nemesio Ruben Oseguera Cervantes, also known as \"El Mencho\", is the leader of the Jalisco New Generation Cartel, considered before the war one of the most powerful criminal organizations in the Americas. Now, he is the main commander of the cartels' military, a combination between already existing power and seized equipment during the initial uprising. Starting as a poor kid in Michoacan, he rose in the criminal world under the Milenio Cartel until becoming the absolute ruler of CJNG in 2009. His power was further secured with the death of \"El Cholo\" in 2021."
+
+LFM_carteles_unidos_tfx: "Carteles Unidos"
+LFM_carteles_unidos_tfx_desc: "Carteles Unidos (\"United Cartels\" in English) was a criminal alliance between different cartels, on its origins to combat Los Zetas, and later, the Jalisco New Generation Cartel, and mainly operating in Guerrero. This unstable alliance was born out of necessity, and conflict between the groups is not uncommon, but they are now once again united in the brutal fight for the control of Mexico."
+LFM_templar_threat_idea: "Templars Threat"
+LFM_templar_threat_idea_desc: "The Knights Templar Cartel uses the name of the Poor Fellow-Soldiers of Christ and of the Temple of Solomon, a Catholic military order during the period of the Kingdom of Jerusalem. Forced into an alliance with La Familia Michoacana at the start of the war, many among their ranks, led by Servando Gomez Martinez (known as La Tuta) are rumoured to be preparing an internal split within the cartel's ranks. Despite the claims of Jose Alfredo Hurtado Olascoaga they are just unfounded claims to weaken the cartel, tensions are increasing."
+LFM_codigo_de_los_caballeros_templarios_idea: "Michoacan Templar Knights Code"
+LFM_codigo_de_los_caballeros_templarios_idea_desc: "The Templar Knights Cartel is not only a cartel in the commonly understood meaning of the word. Despite openly being a criminal organization, they claim legitimacy in the fact they are Christian. As the remains of La Familia Michoacana in the state, they follow a strict 53 points moral code, based on the moral code of the original Knights Templars. Members swear to \"help the poor and helpless, fight against materialism, respect women and children, not kill for money, and not use drugs\". Disobeying this code as member of the cartel is usually punished with death."
+LFM_shadow_businesses_idea: "Businesses in the Shadows"
+LFM_shadow_businesses_idea_desc: "As victory comes, theocratic sentiment in Mexico rises, since the new overlords proclaim loyalty to the pope of Rome, and they also claim to be the direct heirs of the Poor Fellow-Soldiers of Christ and of the Temple of Solomon. But behind the scenes, the links with organized crime are huge. Despite the public claims of leaving behind that life, and even harsh sentences for drug traffiking in official law, there is still a huge drug market to sustain the state, and the true reality of the Mexican regime is still marked by drugs."
+
+LZM_unquestionable_doctrine_idea: "The Unquestionable Doctrine"
+LZM_unquestionable_doctrine_idea_desc: "Church of the Living God, Pillar and Ground of the Truth, The Light of the World. As its name suggests, this faith does not support any kind of discourse alternative to the official creed. Despite only suffering from one important schism, in 1942, the church is very strict on what's allowed and what's rejected, with Restorationist, nontrinitarian views, and the proclamation of the Bible as the only valid theological text. Any other distraction is not worth of following, and a sin. Those who followed Naason fully understand this, and they will protect his church, no matter the cost."
+LZM_overbearing_federal_oversight_idea: "Overbearing Federal Oversight"
+LZM_overbearing_federal_oversight_idea_desc: "La Luz del Mundo, for years, has been infiltrated by members of the federal government. Today, these connections have become extremely useful to keep the church under the control of Mexico City, fighting on the same side. However, voices increasingly critical with the secular and even discriminatory attitude of government officials are plotting to cut off this support, and either secure their own influence, or declare independence against the central government. Naason Joaquin Garcia is not a reliable partner for the defense of the capital."
+
+##############################################################
+### Events
+##############################################################
+
+MCW_misc.1.t: "Templars Knight of Michoacan Attempt Coup"
+MCW_misc.1.d: "[Placeholder]"
+MCW_misc.1.a: "The Templars Knights succeed"
+MCW_misc.1.b: "La Familia Michoacana Stands..."
+
+#################################################################################
+### Custom Tooltip
+#################################################################################
+
+MEX_gobierno_federal_faction: "Gobierno Federal"
+SIN_la_federacion_faction: "La Federación"
+CDJ_las_4_letras_faction: "Las 4 Letras"
+
+LFM_templar: "Los Caballeros Templarios"
+LFM_templar_DEF: "the Templar Knights"
+LFM_templar_ADJ: "Templar"
+LFM_templar_victory: "Order-State of Mexico"
+LFM_templar_victory_DEF: "The Mexican Order-State"
+LFM_templar_victory_ADJ: "The Templar Knights"
+
+LZM_unifier: "Heavenly Kingdom of our Father"
+LZM_unifier_DEF: "the Heavenly Kingdom of our Father"
+LZM_unifier_ADJ: "Fatherly"
+
+#################################################################################
+### Leader Traits 
+#################################################################################
+
+ZAP_heir_of_zapata: "Heir of Zapata"
+CDJ_el_senor_de_los_gallos: "El Señor de los Gallos"
+SIN_el_senor_del_sombrero: "El Señor del Sombrero"
+SIN_son_of_the_mexican_kingpin: "Son of the Mexican Kingpin"
+LFM_el_fresa: "La Fruta"
+LFM_caballero_templario: "El Caballero Templario"
+
+#################################################################################
+### Debug Options
+#################################################################################
+
+#################################################################################
+### GAME RULES
+#################################################################################
+
+The_MEX_Cartel_War: "@MEX §GMexican§! §WCartel War§! §RWinner§!"
+MEX_win_TXT_DESC: "§d\"Tenemos que hacer todo para conseguir la paz\"§!\n   - Andres Manuel López Obrador (AMLO) \nAfter the Mexican Collapse, in the §RCartel War§! the Central Government led by AMLO will reunify the broken Country.\n\n\n\n\n\n\n\n   £GFX_Andres_Manuel_Lopez_Obrador\n\n\n\n\n\n\n\n\n-------------------------------------"
+LZM_win_TXT: "@LZM §PLa Luz del Mundo§!"
+LZM_win_TXT_DESC: "\nAfter the Mexican Collapse, in the §RCartel War§! §P\"La Luz del Mundo\"§! at first, will help the Central Government but after they will revolt against them and established a New Mexican State.\n\n\n\n\n\n\n\n   £GFX_naason_merari\n\n\n\n\n\n\n\n\n-------------------------------------"
+SIN_win_TXT: "@SIN §aCartel de Sinaloa§!"
+SIN_win_TXT_DESC: "§g\"Si me atrapan o me matan, nada cambia\"§!\n   - El Mayo Zambada \nAfter the Mexican Collapse, in the §RCartel War§! the Cartel of Sinaloa will consolidate their control over the broken Country.\n\n\n\n\n\n\n\n   £GFX_el_mayo_portrait\n\n\n\n\n\n\n\n\n-------------------------------------"
+CDJ_win_TXT: "@CDJ §aCartel Jalisco Nueva Generación§!"
+CDJ_win_TXT_DESC: "§g\"Soy Mencho, Wey!\"§!\n   - El Mencho \nAfter the Mexican Collapse, in the §RCartel War§! the CJNG will consolidate their control over the broken Country.\n\n\n\n\n\n\n\n   £GFX_el_mencho_portrait\n\n\n\n\n\n\n\n\n-------------------------------------"
+LFM_win_TXT: "@LFM §aLa Nueva Familia Michoacana§!"
+LFM_win_TXT_DESC: "§g\"Anda muy bélica la fresada\"§!\n\nAfter the Mexican Collapse, in the §RCartel War§! La Familia Michoacana will avoid the Templar Coup and consolidate their control over the broken Country.\n\n\n\n\n\n\n\n   £GFX_el_fresa_portrait\n\n\n\n\n\n\n\n\n-------------------------------------"
+Templar_win_TXT: "£GFX_TFX_MEX_templar_flag  §gLos Caballeros Templarios§!"
+Templar_win_TXT_DESC: "§g\"Where weakness is found, the Templar give strength\nWhere silence is present, the Templar give his voice\nWhere poverty is found, the Templar show his generosity\"§!\n   - Code no.53 In Michoacan Templar Codes\nAfter the Mexican Collapse, in the §RCartel War§! La Familia Michoacana will fall over the Templar Coup and the Michoacan Templar Cartel will consolidate their §g¿Theocracy?§!.\n\n\n\n\n\n\n\n   £GFX_tuta_portrait\n\n\n\n\n\n\n\n\n-------------------------------------"
+GUC_win_TXT: "@GUC Cartel del Golfo"
+GUC_win_TXT_DESC: "After the Mexican Collapse, in the §RCartel War§! the Cartel del Golfo will consolidate their control over the broken country.\n\n\n\n\n\n\n\n   £GFX_el_comandante_roque_portrait\n\n\n\n\n\n\n\n\n-------------------------------------"
+TFX_ZAP_win_TXT: "@ZAP §REjercito Zapatista de Liberación Nacional§!"
+TFX_ZAP_win_TXT_DESC: "§R\"la lucha es como un círculo. Se puede empezar en cualquier punto, pero nunca termina\"§!\n   - Subcomandante Galeano \nAfter the Mexican Collapse, in the §RCartel War§! the EZLN will succeed in their Second Zapatist Revolution.\n\n\n\n\n\n\n\n   £GFX_subcomandante_moises_portrait\n\n\n\n\n\n\n\n\n-------------------------------------"
+
+#################################################################################
+### Testing Cartel War Loc
+#################################################################################
+
+FNA_samuel_garcia_char: "Samuel Garcia"
+CDJ_nemesio_oseguera_cervantes_char: "\"El Mencho\""
+CJZ_juan_pablo_ledezma: "\"JL\""
+CDA_alfredo_aleman_char: "El \"Comandante Aleman\""
+LZM_naason_merari_char: "Naasón Merarí Joaquín García"
+MAY_victor_rosales_char: "Victor Rosales"
+YUC_layda_sansores_char: "Layda Sansores San Román"
+SON_alfonso_durazo_montano_char: "Alfonso Durazo Montaño"
+YQI_mario_luna_romero_char: "Mario Luna Romero"
+VRA_comandante_roldan_char: "Comandante Roldán"
+CBC_rafael_quintero_char: "\"Don Rafa\""
+CGV_el_chapo_isidro_char: "El \"Chapo Isidro\""
+CZV_jorge_luis_chavez_char: "El \"Monstruo\" Chavez"
+HST_huastec_council_char: "Indigenous Council"
+GUC_comandante_roque_char: "El \"Comandante Roque\""
+CNW_el_huevo_trevino_char: "El \"Huevo\" Treviño"
+LFN_el_comisario_char: "El \"Comisario\""
+SIN_mayo_zambada_char: "El \"Mayo\" Zambada"
+NJM_antonio_lara_caballero_char: "\"Martin de Tours\""
+PDP_consejo_popular: "Consejo Popular Revolucionario"
+FEM_juan_carlos_03_char: "El \"03\""
+LFM_jose_alfredo_el_fresa_char: "El \"Fresa\""
+LFM_servando_gomez_char: "La \"Tuta\""
+LFM_servando_gomez_char_desc: "Servando Gomez Martinez, also known as \"La Tuta\" (The Teacher) was born at Arteaga, Michoacan, Mexico on February 6, 1966. He was described as a \"restless kid\", and studied to be a professor for elementary school. He worked on that profession for a decade, since obtaining his first teaching job in 1985, and spent it on Arteaga Normal School. However, he later left the job on the need of money, and worked as a farmer for some years, until finally starting to get inside the criminal world. According to his brother, as early as 2001 or earlier he was involved with drugs and crime, swearing allegiance to the Familia Michoacana Cartel. This organization began to decay with the rise of self-defence forces in Guerrero and the rise of other major cartels.\n\nIn the chaotic period of 2010-2011, following the alleged death of co-founder Nazario Moreno (he later turned out to be alive) the Familia Michoacana Cartel splitted, on of these new cartels being the Knights Templar Cartel. First led by Nazario Moreno Gonzalez, since his death in 2014 Servando became the leader, and continues to this day. At first just one of its many splinters, the organization became one of the most important successors of the Familia Michoana Cartel. On February 27, 2015, he was captured, and was transferred to the Federal Social Readaptation Center No. 1, a maximum-security prison in Almoloya de Juarez, State of Mexico.\n\nThe police were able to find him, hiding in a cave near Morelia, using the traces left behind by the shopping of a cake by his girlfriend. He spent many years in prison after that, and finally, on June 2019, he was sentenced to 55 years in jail for the kidnapping of a businessman in 2011, along with the charges of organized crime, kidnapping, and drug trafficking offenses displayed on March 2015. The collapse of the United States into anarchy, and specially the Mexican government after that, presented him with an opportunity to escape, helped by his comrades from the cartel.\n\nFree again, along with Jose Alfredo Hurtado Olascoaga he rises up against the state, moving from prison to the frontlines. The question now is... will this unstable alliance remain, or will one stomp over the other?"
+SCN_hilda_gonzales_klusmann: "Hilda Gonzales Klusmann"
+OXC_alejandro_murat_hinojosa: "Alejandro Murat Hinojosa"
+CTE_isael_gonzalez_char: "Isael González Vazquez"
+SLR_elliot_escobar_gomez_char: "Elliot Escobar Gómez"
+CCB_don_jose_cabrera_char: "Don Jose Cabrera"
+CST_rutilio_escandon_cadenas_char: "Rutilio Escandón Cadenas"
+TJC_Enedina_Arellano_char: "Enedina Árellano Félix"
+BCR_Francisco_Pelayo_char: "Francisco Pelayo Covarrubias"
+BCR_Marina_del_Pilar_char: "María del Pilar Ortiz"
+TNG_flaquillo_huerta_char: "El \"Flaquillo\" Huerta"
+LRS_el_tochin_char: "El \"Tochin\""
+ARD_celso_ortega_char: "La Ardilla Ortega"
+ITS_leader_char: "El Individuo Salvaje"
+ZAP_subcomandante_moises_char: "Subcomandante Moises"
+USM_art_del_cueto_char: "Art del Cueto"
+
+ZAP_subcomandante_marcos_char: "Subcomandante Galeano"
+ZAP_comandante_zebedo_grl: "Comandante Zebedo"
+ZAP_comandante_tacho_grl: "Comandante Tacho"
+ZAP_comandanta_esther_grl: "Comandanta Esther"
+ZAP_comandanta_fidelia_grl: "Comandanta Fidelia"
+ZAP_comandante_alejandro_grl: "Comandante Alejandro"
+ZAP_comandante_eduardo_grl: "Comandante Eduardo"
+
+
+#################################################################################
+### New Party Names
+#################################################################################
+
+LFM_tuta_party_name_change_long: "Los Caballeros Templarios de Michoacana"
+LFM_tuta_party_name_change_short: "Templar Kinghts"

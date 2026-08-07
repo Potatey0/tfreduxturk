@@ -1,0 +1,68 @@
+﻿l_english:
+ #Focuses
+ #-Civil War
+ #-Unification
+
+ #Ideas
+ MBL_the_new_generation: "The New Generation"
+ MBL_bleeding_bolsonarism: "Bleeding Bolsonarism"
+ MBL_bleeding_bolsonarism_desc: "Although the right wing surge following the fall of Dilma greatly expanded the number of members within our movement, many of them turned out to be uncompromising Bolsonarists, disagreeing with our opposition to his presidency, deserting our movement."
+ MBL_experienced_militancy: "Experienced Militancy"
+ MBL_experienced_militancy_desc: "Our movement has its origins as one of the main names organizing the protests that led to the ousting of the Dilma presidency in 2015, operating like a silicon-valley start up, one with the sole purpose of organizing protests and political engagement, maintaining an active militancy ever since."
+ MBL_inconsistent_ideologies: "Inconsistent Ideologues"
+ MBL_inconsistent_ideologies_desc: "Despite taking a hard stance against both Lula and Bolsonaro, its not exactly clear for most of the population what the movement stands for, with many of our spokesmen following a non-written political program."
+ MBL_lessons_from_scandinavia: "Lessons from the Scandinavian Model"
+ MBL_lessons_from_scandinavia_desc: "There are no arguments against facts. The model adopted by Nordic countries has proven to be the best for protecting civil rights while ensuring that the basic rights of citizens are satisfied. Glenda gave us the concept of Gender Reconciliation, now get ready for Class Reconciliation."
+ MBL_enlightened_technocracy: "Enlightened Technocracy"
+ MBL_enlightened_technocracy_desc: "Enough of these old mummies who take advantage of legal loopholes to monopolize political power, and of loudmouthed demagogues who exploit the most basic sensibilities of the population for their own benefit. It's time for a new era of truly efficient governance!"
+ MBL_by_the_book: "By the Book"
+ MBL_by_the_book_desc: "\"Liberal in economics and conservative in customs\" is simply common sense. These were the principles that guided humanity to unprecedented prosperity over the last few centuries, and will guide Brazil forward from now on!"
+ MBL_genz_chauvinism: "Gen-Z Chauvinism"
+ MBL_genz_chauvinism_desc: "There's nothing left for the beta. BRVTAL."
+ MBL_the_leadership_debacle: "The Leadership Debacle"
+ MBL_the_leadership_debacle_desc: "Although the movement rallied around their founder, Renan Santos, at the onset of the civil war, the upper echelons of the MBL remains divided between two main factions, the “Ousadistas” and the “Muralhistas”. The two factions have their own visions on how to lead the movement going forward, and it is only a matter of time before a decision has to be made."
+ #Decision Categories
+
+ #Missions
+
+ #Decisions
+
+ #BOP
+ 
+ #Country Flag
+ 
+ #Tooltips
+
+ #Faction
+ 
+ #Parties
+ MBL_national_socialist_party: "§ROUTLAWED§!"
+ MBL_national_socialist_party_long: "§ROUTLAWED§!"
+ MBL_fascist_party: "§ROUTLAWED§!"
+ MBL_fascist_party_long: "§ROUTLAWED§!"
+ MBL_nationalist_party: "§ROUTLAWED§!"
+ MBL_nationalist_party_long: "§ROUTLAWED§!"
+ MBL_authoritarian_democrat_party: "MBL (NR)"
+ MBL_authoritarian_democrat_party_long: "Free Brazil Movement (Neo-Reactionaries)"
+ MBL_conservative_party: "MBL (C)"
+ MBL_conservative_party_long: "Free Brazil Movement (Conservatives)"
+ MBL_market_liberal_party: "MBL (L)"
+ MBL_market_liberal_party_long: "Free Brazil Movement (Liberals)"
+ MBL_social_liberal_party: "MBL (P)"
+ MBL_social_liberal_party_long: "Free Brazil Movement (Progressives)"
+ MBL_social_democrat_party: "§RSUSPENDED§!"
+ MBL_social_democrat_party_long: "§RSUSPENDED§!"
+ MBL_libertarian_socialist_party: "§ROUTLAWED§!"
+ MBL_libertarian_socialist_party_long: "§ROUTLAWED§!"
+ MBL_communist_party: "§ROUTLAWED§!"
+ MBL_communist_party_long: "§ROUTLAWED§!"
+ MBL_totalitarian_socialist_party: "§ROUTLAWED§!"
+ MBL_totalitarian_socialist_party_long: "§ROUTLAWED§!"
+
+ #Country
+ #Summary
+ #Events
+ MBL.1.t: "Civil War Intro Event"
+ MBL.1.d: ""
+ MBL.1.a: "Missão dada..."
+ ### You are looking at the loc file for any secrets or future content aren't you? FELINA MALDITA!!!!!!! Maybe you should check the GFX folder... ###

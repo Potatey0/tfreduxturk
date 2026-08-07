@@ -1,0 +1,612 @@
+﻿l_english:
+ # Characters
+ GER_karl_habsburg: "Karl von Habsburg"
+ GER_karl_ii_regnal: "Karl II"
+ AUS_Rudolf_Striedinger: "Rudolf Striedinger"
+ AUS_Robert_Brieger: "Robert Brieger"
+ AUS_Johann_Frank: "Johann Frank"
+ AUS_Martin_Dorfer: "Martin Dorfer"
+ AUS_Franz_Reissner: "Franz Reißner"
+ AUS_Karl_Schmidseder: "Karl Schmidseder"
+ AUS_Erwin_Hameseder: "Erwin Hameseder"
+ AUS_Robert_Prader: "Robert Prader"
+ GER_svenja_hahn_hog: "Svenja Hahn"
+ GER_sebastian_kurz_hog: "Sebastian Kurz" 
+ GER_jean_claude_juncker_hog: "Jean Claude Juncker"
+ GER_pavo_barisic_hog: "Pavo Barisic"
+ GER_raphael_glucksmann_hog: "Raphael Glucksmann"
+ GER_Peter_Erdo_for: "Peter Erdo"
+ GER_robert_prevost_for: "Robert Prevost"
+ GER_robert_sarah_for: "Robert Sarah"
+ GER_Luis_Antonio_Tagle_for: "Lusi Antonio Tagle"
+ GER_alain_escada_for: "Alain Escada"
+ GER_kevin_farrell_for: "Kevin Farrell"
+ GER_Hans_Hermann_Hoppe_for: "Hans Hermann Hoppe"
+ GER_richard_moore_int: "Richard Moore"
+ GER_spirit_of_jelacic: "Spirit of Jelacic"
+
+ GRE_Pavlos_of_Greece: "Pavlos of Greece"
+ IRE_eleanore_von_Habsburg_Lothringen: "Eleonore von Habsburg-Lothringen"
+ ITA_Prince_Carlo: "Prince Carlo"
+ ITA_prince_pedro: "Prince Pedro"
+ DEN_Frederik_X: "Frederik X"
+ SER_Ferdinand_Habsburg_Lothringen: "Ferdinand Habsburg-Lothringen"
+ PLD_Alexander_von_Sachsen_Gessaphe: "Alexander von Sachsen-Gessaphe"
+ PLD_Adam_Karol_Czartoryski: "Adam Karol Czartoryski"
+ PLD_Gloria_Habsburg: "Gloria Habsburg"
+
+ # National Focus
+ GER_holy_presidency: "Holy Presidency"
+ GER_holy_presidency_desc: "Many thought that the fate of the Habsburg family was to be lost in history, forgotten and powerless, left buried in dust for all eternity. However, the goddesses of destiny had other plans. Finally, after decades lurking in the shadows, carefully puppeting the strings behind the scenes, our family is back at the peak of power in Europe. \n\nTo fit the modern age, we have to play the role of 'president'. No matter, slowly we will seep in, take back everything that is rightfully our family's, no matter which method"
+ GER_the_passing_of_the_torch: "Passing of the Torch"
+ GER_the_passing_of_the_torch_desc: "Democracy has always been a thorn to our God-given right to rule over God's earth. Yet now it will become our instrument to place the ministers we want installed to further our plans to cement a new Habsburg monarchy. Snap elections shall be held to get our stooges in place. Of course we might have to use a bit of bribing and vote tampering to get our stooges to win. Once the torch is passed to us, our power will consolidate and the restoration of the monarchy will be an inch closer to reality."
+ GER_ally_with_the_church: "Ally With the Church"
+ GER_ally_with_the_church_desc: "The Catholic Church and the Habsburg family have had a long warm relationship in European politics. With our plans in motion to secure Karl von Habsburg's coronation to be seen as legitimate, we must call favors with the Church to call upon God's grace to enshrine the Habsburg monarchy to once more be given the right to rule over all of Europe and secure its future from the threats that pose to us.\n\nThe Church will surely have some reluctant voices, but if we sway enough of the conservatives by promising to tighten some religious freedoms of the unbelievers and expand some of their privileges, this will surely be a mutualistic relationship for us."
+ GER_forge_a_pan_national_identity: "Forge a Pan-National Identity"
+ GER_forge_a_pan_national_identity_desc: "Europe is not a mere geogreaphic location as Bismarck once put it so. It is the heritage, the history, and the blood which all Europeans share. Our cultures all stem from the same roots, our footsteps cover each and every continent, our power once undeniable. Now it is more important than ever for us Europeans to unite as one, against the greatest threat we have ever had to face. We must teach all our citizens, all our brothers and sisters, that we are a family and not enemies."
+ GER_saving_our_homeland: "Saving Our Homeland"
+ GER_saving_our_homeland_desc: "You cannot ask people to die for a homeland that lets them languish. The profound internal damage from the pandemic and the war, shattered eastern cities, a refugee crisis, and deep collective despair, must be addressed with the same urgency as military preparedness.\n\nThis is a vast internal reconstruction project, not just of rail lines and power grids, but of social trust. It federally funds mental health clinics, community integration programs for the displaced, and a continent-wide veteran support system. The goal is to knit the tangible and psychological fabric of the nation back together, creating a foundation of resilience that no enemy propaganda can easily unravel."
+ GER_european_welfare_reform: "European Welfare Reform"
+ GER_european_welfare_reform_desc: "Security is more than tanks and borders. In the face of existential threat, the state must prove its value in the daily lives of every citizen. This proposed law, then, will establish a federal standard for a robust social safety net: a continent-wide minimum income, universal childcare support, and a harmonized public healthcare framework.\n\nThe rationale is pragmatic, not merely ideological. Absolute social cohesion is the ultimate national security asset. When the crisis comes, every person must know, concretely, that the system they are being asked to defend will defend their family's health, dignity, and basic economic security without question. It builds a loyalty deeper than rhetoric."
+ GER_return_in_faith: "Reborn in Faith"
+ GER_return_in_faith_desc: "The profound crises of recent years have ignited a quiet but widespread search for meaning beyond politics or economics, something the state has absolutely taken note of. This policy is not about establishing a theocracy, but about formally recognizing the cultural and moral role of the Church as a stabilizing institution. It involves the restoration of historic religious sites as public monuments, the introduction of optional ethics and religious history courses in state schools, and the inclusion of Church representatives in advisory roles for social programs. The goal is to offer a framework of tradition and community to a generation grappling with dislocation and loss, fostering a shared moral language that can unite a diverse continent without coercing belief."
+ GER_reform_voting_laws: "Reform Voting Laws"
+ GER_reform_voting_laws_desc: "The old systems, based on rigid national quotas and complex bureaucratic hurdles, are seen as part of what failed us in the crisis. This is a practical overhaul of how Europe elects its federal parliament. It simplifies voter registration into a single continental registry and explores reforms like ranked-choice voting for transnational candidate lists.\n\nOur aim then, is to make the European government feel more directly accountable to its citizens, rather than to a maze of national intermediaries. Critics call it a centralizing power grab that weakens local representation, while proponents argue it is the only way to build a genuine, responsive European democracy that people can believe in."
+ GER_true_european_democracy: "Truly European Democracy"
+ GER_true_european_democracy_desc: "This shall be our next logical, and controversial, step. It proposes a significant shift of legislative authority from the Council of national ministers to the directly elected European Parliament. Key areas of continental policy, from defense budgeting to core elements of the single market, would be decided by MEPs representing pan-European constituencies.\n\nThe idea is to create a clear center of democratic legitimacy where laws are made for Europe, by Europeans, without being diluted by endless intergovernmental bargaining. It is a vision of the Federation as a cohesive democratic polity, not merely a partnership of states, and its debate will define our political essence."
+ GER_unexpected_coronation: "The Unexpected Coronation"
+ GER_unexpected_coronation_desc: "It was a legal formality, already voted on and settled in the chambers of the Strasbourg Parliament. Yet, when Karl von Habsburg finally took the ancient crown, the moment felt heavier than anyone predicted. The televised ceremony from Vienna was not about surprise, but about solemnity.\n\nFor a population still reeling from war and collapse, it presented a powerful, if controversial, image: a direct line to a past age of stability. The government frames it not as a seizure of power, but as the acceptance of a singular, enduring office. In a fractured world, they argue, you need a symbol that transcends the next election cycle, a personification of Europe itself."
+ GER_calls_to_the_world: "Calls to the World"
+ GER_calls_to_the_world_desc: "Our diplomatic corps are now engaged in its most critical campaign, targeting nations watching our struggle from the sidelines. The argument is straightforward. We are no longer the dominant, sometimes arrogant power of the last century. We are a wounded civilization, seeking equitable partnerships based on mutual interest and a shared concern over a world without balance.\n\nThe focus is on energy agreements, technology sharing, and strategic investment, particularly in Africa and South America. The unspoken text is clear: a world dominated solely by the victorious East is a world of vassals. We offer a third path, one of sovereignty and sophisticated, respectful collaboration."
+ GER_continental_brinkmanship: "Continental Brinksmanship"
+ GER_continental_brinkmanship_desc: "The border with the Russian sphere is a permanent, tense scar. This policy is a deliberate strategy of controlled, escalating pressure. It involves authorizing military patrols that test reaction times in contested air and sea zones, initiating persistent cyber probes against occupation administration servers, and publicly amplifying reports of civil unrest behind the enemy line. The objective is not to start a total war we are not ready for, but to keep the enemy politically and militarily insecure. It is a continuous reminder that their hold is contested, and that the cost of maintaining it will remain unacceptably high."
+ GER_covert_action: "Covert Action"
+ GER_covert_action_desc: "Since conventional military options are off the table, at least for now, we must fight in the shadows. This directive authorizes and expands activities we officially deny. It means channeling secure funds, encrypted communication gear, and targeting intelligence to underground networks in the occupied territories, keeping the spirit of resistance alive.\n\nSimultaneously, it involves a quieter war of influence: discreet lobbying in neutral capitals to counter enemy narratives, cultivating sources within adversarial industries, and employing cyber tools to subtly degrade enemy logistics. It is an ethically murky but operationally vital front, a necessary compromise to prepare the ground for future possibilities."
+ GER_show_them_our_strengh: "Project Our Power"
+ GER_show_them_our_strengh_desc: "An Europe that cannot protect its allies is a Europe with no future. This initiative moves from planning to action, establishing permanent forward operating bases for integrated European brigades in potential allies. It finalizes the standing naval group for the Mediterranean and accelerates joint air defense drills across Southern Europe. The public message is one of reassurance and proactive defense. The real message, sent to both adversaries and hesitant partners, is that Europe has the unified political will to deploy and sustain hard power beyond its own immediate borders for the first time."
+ GER_prepare_for_the_coming_war: "Preparations for the Coming War"
+ GER_prepare_for_the_coming_war_desc: "The High Command of the European army operates on a single consensus, that the current peace is an armed truce. This focus is the bureaucratic and industrial embodiment of that grim reality. It mandates the stockpiling of critical materials like pharmaceuticals, rare earth elements, and refined fuels under a new Strategic Continent Act. It pairs civilian manufacturing plants with military advisors for swift wartime conversion. Reserve training is intensified and universal civil defense instruction is added to secondary school curricula.\n\nThis is the undramatic, essential work of hardening a society, transforming a trauma-scarred population into one capable of enduring, and prevailing, in a conflict everyone sees on the horizon."
+ GER_new_world_old_figures: "New World, Old Figures"
+ GER_new_world_old_figures_desc: "Centuries ago our family was the dominant force in European politics. We ruled many empires, and we even had most of the world under our grasp. But generations of incompetence and degradation of our power saw our family lines crumble over Europe until the last thread in Austria saw the death of the final Habsburg empire at the end of the First World War.\n\nNow in Europe's great time of need against the Russian menace, we have returned to the forefront and we will lead Europe once more. We shall not squander this given opportunity to right the failures of the past. No, never again shall the Habsburg name be tarnished, we will have it all and we shall make use of this new age and world's resources to achieve glory forever more."
+ GER_shadows_of_vienna: "Shadows of Vienna"
+ GER_shadows_of_vienna_desc: "We need to begin implementing the seeds to make our takeover legitimate to all of Europe. Our past control of several regions of Europe are marked with disdain by the people we once ruled over. However, it is best to begin our conspiracy in our birth home and what was once the center of European politics: Vienna. From there we will consolidate our power and begin our plans to influence the new European state into our direction."
+ GER_increase_influence_of_the_peu: "Increase Influence of the PEU"
+ GER_increase_influence_of_the_peu_desc: "The Pan-European Union has evolved from a historical advocacy group into a powerful political and cultural engine within the new Federation. Thus we must make sure that this relationship should be formalised.\n\nWe must integrate PEU chapters into civic education initiatives, fund their cultural exchange programs that connect the youth from Portugal to the Polish border zone, and grant them an official advisory role in federal heritage projects.\n\nThe goal is to systematically promote a layered identity: one can be Bavarian or Catalan, while being fundamentally European. The PEU becomes the primary cultivator of the shared civic mythos the monarchy symbolizes, shaping the patriotism of the next generation."
+ GER_european_crusade: "European Crusade"
+ GER_european_crusade_desc: "The time for covert action and diplomatic pressure is passing. The propaganda machinery shifts fully, invoking the shared history and faith of a captive Europe suffering under occupation. It is the final, public mobilization of our society and economy for the singular purpose of breaking the chains binding our eastern brothers.\n\nEvery resource, every broadcast, and every school lesson will now orient towards this goal. The \"Crusade\" is a powerful, dangerous unifying myth, designed to forge the collective will necessary to endure the coming storm and justify the immense sacrifice it will demand."
+ GER_form_the_imperial_guard: "Form the Imperial Guard"
+ GER_form_the_imperial_guard_desc: "The regular armies of the Federation are formidable, but they answer to shifting ministers and parliamentary committees. But the Imperial Guard will be a new formation, a corps d'élite drawn from volunteers across the continent, sworn by personal oath directly to the Crown as the guardian of the constitutional order and the person of the Monarch.\n\nIt is as much a political symbol as a military one, representing a loyalty that transcends national contingents. Equipped with the finest gear and intended for the most critical missions, the Guard serves a dual purpose: to be an unbreakable spearhead in battle, and a living, armed embodiment of the unified European ideal the monarchy represents."
+ GER_recruit_the_very_best: "Recruit the Very Best"
+ GER_recruit_the_very_best_desc: "Modern war is won by precision, intelligence, and technological overmatch as much as by mass. This initiative establishes the Office for Strategic Talent, a federal agency with unprecedented reach. It is tasked with identifying and recruiting not just elite soldiers, but the leading engineers, cyber-warfare experts, physicists, and logisticians from across the continent and beyond.\n\nThe offer is a combination of vast resources, patriotic purpose, and a blank check to innovate outside of traditional military bureaucracy. The goal is to create concentrated cells of brilliance, providing our forces with revolutionary advantages and solving strategic problems that conventional thinking cannot, ensuring our edge is qualitative and profound."
+ GER_ustani_bane: "Spirit of Jelacic"
+ GER_ustani_bane_desc: "palceholder"
+ ##econ tree
+ GER_Post_capitalist_transition: "The Post-Capitalist Reset"
+ GER_Post_capitalist_transition_desc: "Decades of war and upheaval have strained the old capitalist systems, leaving them fragmented and inefficient in a Europe demanding reconstruction and stability. Thus, we must aim not for a sudden, doctrinaire revolution but for a managed and pragmatic shift.\n\nState-sponsored economic councils will be established to gradually guide key industries, energy, heavy manufacturing, and transportation, toward a model of directed production. The goal is to prioritize Europe’s long-term strategic needs and self-sufficiency over volatile market forces, blending industrial planning with remaining private enterprise in a new, hybrid system."
+ GER_reconstruct_europe: "Reconstruct Europe"
+ GER_reconstruct_europe_desc: "The scars of the First European War run deep, with infrastructure shattered from the Rhine to the Danube. This program is a vast, continent-wide mobilization of labor and resources dedicated to physical restoration. It goes beyond mere repair, aiming to reforge the Empire’s connective tissue. Imperial engineers and work brigades will rebuild bridges, railways, and roads, with a particular emphasis on integrating the war-ravaged eastern regions. We shall seek to provide not just employment but a tangible sense of progress and imperial European unity rising from the ashes."
+ GER_empower_national_institutions: "Empower National Institutions"
+ GER_empower_national_institutions_desc: "A delicate balance lies at the heart of the European Empire: the centralized authority of the Habsburg crown and the historic identities of its constituent regions. By devolving certain administrative powers, in areas like local justice, cultural affairs, and minor infrastructure, to regional diets and governments, the Empire hopes to foster loyalty through autonomy. The aim is to make the Habsburg framework feel less like an occupying bureaucracy and more like a protective umbrella under which local traditions and governance can responsibly flourish."
+ GER_contorl_the_zeitgeist: "Control the Zeitgeist"
+ GER_contorl_the_zeitgeist_desc: "In an age of uncertainty, shaping the public narrative is paramount. Through strategic patronage of academies, artists, and media, the state will subtly promote a unifying ethos: the historical necessity and civilizing mission of the House of Habsburg. It encourages narratives of shared destiny, imperial citizenship, and the perils of the chaotic world outside its borders, aiming to cultivate a public consciousness that naturally aligns with the regime's stability and vision."
+ GER_wealth_based_nobility: "Wealth Based Nobility"
+ GER_wealth_based_nobility_desc: "Hereditary privilege alone is no longer sufficient, it must be paired with tangible economic contribution and skill. Successful industrialists, financiers, and innovators who demonstrate loyalty and significant wealth will be eligible for patents of nobility. The objective is twofold: to inject fresh capital and entrepreneurial vigor into a sometimes-stagnant aristocratic class, and to tether the Empire’s new economic elites directly to the crown, creating a loyal class of elites invested in the imperial project."
+ GER_new_social_standards: "New Social Standards"
+ GER_new_social_standards_desc: "Recognizing that a stable empire requires a contented populace, thus we must mandate Imperial minimums for worker safety, daily rest periods, and a basic, standardized wage across key industries. Furthermore, it lays the groundwork for state-funded schools and rudimentary healthcare clinics in major urban centers. These are not acts of mere charity, but calculated investments in public health, literacy, and productivity, designed to foster a healthier, more skilled workforce and mitigate the social unrest that plagued Europe before the war."
+ GER_all_power_to_the_nobles: "All Power to the Nobles"
+ GER_all_power_to_the_nobles_desc: "Regional and economic governance should be formally placed in the hands of the strengthened nobility. Major industrial complexes, agricultural sites, and even local administrative functions shall be granted as fiefs to trusted aristocratic families, who are given sweeping authority to manage them as they see fit, answerable primarily to the Crown. The central bureaucracy is dramatically scaled back, with the belief that personal aristocratic obligation and local control will prove more efficient and loyal than a vast, impersonal state apparatus."
+ GER_feudalistic_tehcnocracy: "Feudalistic Technocracy"
+ GER_feudalistic_tehcnocracy_desc: "We shall merge the new power of the nobility with the demands of a modern, planned economy. Each aristocratic lord is expected to rule their economic fief not merely by birthright, but with a council of engineers, economists, and scientists. The state will also establish Imperial Technical Academies to educate the scions of nobility in these fields. The ideal is a ruling class that is both traditionally legitimate and technically proficient, applying rational, scientific management to their domains within the broader feudal hierarchy, creating an empire that is technologically advanced yet socially rigid."
+ GER_fourth_feudo_industrial_revolution: "Fourth Feudo-Industrial Revolution"
+ GER_fourth_feudo_industrial_revolution_desc: "With the new socio-economic order consolidating, the Empire turns its gaze to the future. This is a state-driven, massive investment into cutting-edge research and next-generation technology. Imperial institutes receive lavish funding to pioneer breakthroughs in computing, advanced synthetic materials, jet propulsion, and atomic theory, with the express goal to leapfrog potential global competitors and achieve technological supremacy."
+ ##postwar
+ GER_treaty_of_brussels: "Treaty of Brussels"
+ GER_treaty_of_brussels_desc: "For decades Europe has existed in a state of constitutional ambiguity, ruled by documents written for a world that no longer exists. The old order stripped the crown of its rightful authority and reduced the monarchy to a symbol rather than a pillar of governance. This weakness has allowed instability, division, and foreign influence to fester across the continent.\n\nThrough the Treaty of Brussels we shall correct this historic mistake. The constitution will be rewritten to permanently restore the monarchy and enshrine the authority of the crown above all other institutions. Titles once abolished will be returned, noble obligations reaffirmed, and the legal foundation of the European Empire secured for generations to come."
+ GER_corpo_leadership: "Corporate Lordship"
+ GER_corpo_leadership_desc: "The modern workplace has become a hollow imitation of purpose, driven by abstract profits and faceless management. This system has severed loyalty, tradition, and hierarchy from labor, reducing both worker and executive to replaceable parts in an endless machine of inefficiency and resentment.\n\nWe shall return order to production by reshaping the economy along more preferable lines. Corporations will become lordships, offices transformed into courts, and labor bound by oath rather than contract alone. In this system loyalty will be rewarded, hierarchy respected, and productivity strengthened through personal obligation to crown and company alike."
+ GER_oath_of_loyalty: "Swear an Oath of Loyalty"
+ GER_oath_of_loyalty_desc: "The armies of Europe were built under fractured commands and divided loyalties, serving parliaments, committees, and temporary governments. Such disunity weakens discipline and invites hesitation at the moment when decisive action is required.\n\nThis cannot stand. Every soldier, officer, and commander shall swear direct loyalty to House Habsburg and the European Empire. The military will no longer serve shifting political interests but a singular imperial will, unified in purpose and bound by honor to defend the crown and its dominion."
+ GER_utrasarvikingurl: "Ceteris Paribus"
+ GER_utrasarvikingurl_desc: "This cannot stand. Every soldier, officer, and commander shall swear direct loyalty to House Habsburg and the European Empire. The military will no longer serve shifting political interests but a singular imperial will, unified in purpose and bound by honor to defend the crown and its dominion.\n\nWe shall tear away these restraints without mercy. Regulations will be swept aside, corporations dismantled, and their assets sold to loyal shareholders and royal houses. Through this controlled redistribution wealth will once again flow upward through proper channels, binding economic power directly to the imperial elite."
+ GER_break_down_national_barrier: "Break Down National Barrier"
+ GER_break_down_national_barrier_desc: "The nation state has become an obstacle to Europe's destiny, trapping our people within artificial borders and outdated identities. These divisions weaken solidarity and prevent the emergence of a unified continental consciousness.\n\nWe shall move beyond this fractured past. National barriers will be broken down in favor of a shared European identity rooted in history, culture, and imperial destiny. The people of Europe will no longer see themselves as separate nations but as citizens of a single empire with a common future."
+ GER_final_crusade: "The Final Crusade"
+ GER_final_crusade_desc: "For centuries Europe has defined itself through struggle, faith, and conquest, yet hesitation and doubt have dulled its will. Our enemies in the East and South test our resolve, believing Europe too divided and weary to act.\n\nThey are mistaken. This war shall be our final crusade, a decisive campaign to reassert European power and destiny in the Middle East. With faith, fire, and steel we shall carry the banner of the empire forward and close this chapter of history through total victory."
+ GER_restore_euro_centric_order: "Restore the European Centric Order"
+ GER_restore_euro_centric_order_desc: "Against all odds we have reclaimed what was lost and forged a new empire from the ruins of the old world. The crown stands secure, Europe united, and the enemies of our order pushed back by strength and resolve.\n\nThis moment must be marked and remembered. We shall celebrate the restoration of a European centric world, where power, culture, and destiny once again flow from our continent. The age of decline has ended, and an imperial future now stretches endlessly before us."
+ 
+ ##econ type
+ change_economy_type_feudal_capitalism_tt: "Our §YEconomic Type§! Will Be Changed To §CFeudal Capitalism§!"
+ ZZZ_feudal_capitalism: "§YFeudal Capitalism§!"
+ TFR_feudal_capitalism_TT: "§YFeudal Capitalistic Model§!"
+ TFR_feudal_capitalism_TT_LONG: "§g\n\n\n\n\n£GER_TFX_feudal_captialism\n\n\n\n\n\n\nCapital-Feudalism is an economic system in which private companies and businesses operate under a strict social hierarchy. Rather than prices, costs and wages being determined by market, they are chosen by the ruling elite for what they deem is the greater good. The government exercises minimal involvement in regulatory and administrative functions, in exchange for tribute. Similar to India's caste system, Capital-Feudalism combines high tech market centralization with conservative social values, and strict aristocratic democratic rule.§!\n\n\n\n\n\n £consumer_goods_texticon Consumer Goods Factories Factor: §Y-2.0%§!\n £efficiency_growth_texticon Production Efficiency growth: §G+2.0%§!\n £construction_speed_infrastructure_texticon §YInfrastructure§! construction speed: §R-1.5%§!\n £construction_speed_infrastructure_texticon §YOffice Park§! construction speed: §G+1.5%§!\n £GFX_dx_blue Business Value Factor: §G+5.0%§!\n £GFX_dx_yellow Personal Value Factor: §R-5.0%§!"
+ 
+ GER_habsbug_great_reset_dynamic: "Great Feudal Reset"
+ GER_habsbug_great_reset_dynamic_desc: "palceholder"
+ 
+ # Ideas/Dynamic Modifiers
+ GER_desperate_defense_modifier: "Desperate Defense"
+ 
+ GER_pax_europeana: "Pax Europeana"
+ GER_pax_europeana_desc: "Europe has been battered heavily in the last century, we went through 2 World Wars, then 40 years divided by an Iron curtain, before we were finally reunified. But just as the dreams of a united, free Europe were beginning to come true, we were divided once more by the Russian bear. Now however, is not the time for sorrow, now is the time for Europe to rise from the ashes, more united than it has ever been in its past, by the Habsburg Crown, modernised for the 21st century and a glorious era. We shall not weep for the past, but fight to live another day, to avenge it, and to see the errors of history corrected. After all these years, after so many failed experiments thwarted by fascism, communism and all forms of authoritarianism, Richard von Coudenhove-Kalergi's dream of Paneuropa will finally come true through our hard work and determination."
+ GER_church_state_synthesis: "Church and State Synthesis"
+ GER_church_state_synthesis_desc: "For a thousand years, the Church was our compass, a bedrock of faith that shaped our laws, our art, and our very identity. But now, a great silence grows. A cold wind of disbelief has swept across the continent, leaving a void where community and purpose once flourished. However, while we must aim to elevate the status of the Church, it must remain a cultural influence and a symbol of purity and calm, one that influences, but not directs, the day-to-day politics of our land. Let its wisdom inform our conscience and its traditions enrich our culture, but its true power must remain in the quiet moments of reflection it offers to every citizen, believer or not. It is the guardian of our civilisation's soul, not the master of its state."
+ GER_crown_of_the_europeans: "Crown of the Europeans"
+ GER_crown_of_the_europeans_desc: "The Habsburg crown weighs heavy, but not just for Austrians, or even Czechs, Slovaks, Croats or Hungarians, it weighs heavy for all Europeans, even those living in the Russian puppet regimes of the east. No matter, for the House of Habsburg has been given a stronger and more vital role than ever in its thousand year long history, the role of uniting Europe under it. Of course, actions matter louder than words, and as such, we cannot simply afford to play the role of monarchs in the background, but rather proactive figures in our emerging society, one where their gentle yet firm guidance will put our people on the right track. No longer will bickering corrupt politicians be the end all be all of our land, but rather, the holy crown that has been restored will be the head of a renewed Europe."
+ GER_crusaders_of_europe: "Crusaders of Europe"
+ GER_crusaders_of_europe_desc: "The Crusaders of old were brave warriors was not merely one of conquest, but of defending Christendom against the vast horde of enemies, and though they ultimately failed, their legacy has lived on into the modern era. Today, our enemies are not those of other religions, but rather those of the Russian Bear, as our brothers remain chained to the Kremlin, divided and split from their fellow Europeans. Hence, our new crusade is one of liberation and unity. It is a call to mend the fractures of history, to gather every people under the Habsburg banner not as subjects, but as free Europeans. We are the shield that will break their chains, and the sword that will carve a future where no nation is held captive, for this is our sacred vow."
+ GER_european_welfare_reform: "European Welfare Reforms"
+ GER_european_welfare_reform_desc: "Welfare reform is not merely an expansion of state programs; it is a profound reinvestment in our people. We are building a society where no citizen is left to fear illness, poverty, or a lack of opportunity. This means robust healthcare from cradle to grave, world-class education accessible to all, and a dignified safety net that catches every soul. But its true ambition runs deeper. By securing the essentials of life, we are unleashing the potential of a generation. Freed from the anxieties of mere survival, our citizens are empowered to innovate, create, and build. This is the cornerstone of a new European Renaissance, not one of marble and paint, but of human flourishing, where shared prosperity becomes the very engine of our collective strength and unity."
+ GER_legacy_of_the_past: "Legacy of the Past"
+ GER_legacy_of_the_past_desc: "Our past is glorious, for we were one of the great dynasties of western civilization, with holdings from Spain to Romania, from Sicily to the Netherlands. Yet, new generations have grown up unaware of our great achievements, missing or underappreciating such a core part of European history. This cannot be done, we must strive to not just protect our history, but to educate the masses on it, we must elevate the positions of old museums, and push for more patriotic education in school, venerating the crown not just as a symbol of respect, but unity amongst European peoples. For now in the 21st century, we must honour the legacies of Charles V, Maria Theresa and Joseph II, and live up to their names for Europe that they, and all our ancestors, will be proud of."
+ GER_vanguard_of_democracy: "Vanguard of Democracy"
+ GER_vanguard_of_democracy_desc: "Monarchy, despite what many people think, is not inherently incompatible with democracy, that has been a lie perpetuated by those on the far-left and far-right. While yes, it is true that in many cases, monarchies have been used to curtail personal freedoms, we now live in an age where to do that would be archaic and outdated. As such, we will embrace the model of constitutional monarchy, one where the crown plays an important role in society, yes, but democracy itself will be preserved in the constitution, as parliamentary process will be enshrined just as much as the House Hapsburg itself. For with the Russian bear on our doorsteps, we shall show our Eastern brothers an alternative to their puppet shows of theatrics and false leaders, one of true enlightened democracy under our Habsburg Vanguard."
+ 
+ # propoganda shieet
+ GER_habsburg_propaganda_decisions: "Second European Renaissance"
+ TFX_habsburg_propaganda_desc: "[GetHabsburgPropagandaText]"
+ TFX_sec1_desc: "For far too long in our common history have we wasted time on fighting each other, trying to tear ourselves apart.\n\nThe truth is, Europe, this continent that spans through time and space,\nhas always been one entity, one singularity of existence.\n\nOur heritage twines us together, and our shared values unite us forever.\n\n§CFratres Semper!§!"
+ TFX_sec2_desc: "Europe, source of modern civilization and the origin of countless unbelievable innovations.\n\nEurope, the greatest continent that has seen the most rapid development in the entirety of mankind's existence.\n\n§YEurope, our home, our kind, our destiny.§!"
+ TFX_sec3_desc: "Foreign invaders have always had an eye out for the precious lands and plains of Europe.\n\nThey have sought to enslave us, to drive us from our land, to destroy our culture and heritage.\n\nBut each time we have prevailed, we have come together and pushed back our enemies.\n\nNow Europe is at the crossroads of history once more, the fight against the threat in the East is right at hand.\n\n§RVenimus, vidimus, Deus vicit.§!"
+ GER_habsburg_propaganda_decisions_desc: "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+ GER_brothers_in_blood_prop: "§YSTAGE 1:§! Brothers in Blood"
+ 
+ #Tooltips
+ GER_habsburg_eu_unlocked: "Europe has seen the light."
+ decision_reenable_days_tt: "§GThis decision will be able to be retaken in§! §C[?days_reenable_var|0] days.§!"
+ GER_habsburg_propaganda_max: "Our capabilities allow us to have up to §Y[?GER_available_decisions|0]§! propaganda campaigns active at once."
+ GER_habsburg_gain_cores_tt: "We will gain §Ycores§! on §YWestern European§! lands."
+ 
+ #DECISIONS
+ GER_habsburg_propaganda_decisions: "The Second Renaissance"
+ GER_eradicate_the_infection_decision: "Eradicate the Infection"
+ GER_habsburg_prop_brothers: "Blood Brothers"
+ GER_habsburg_prop_europa_united: "Europa United"
+ GER_habsburg_prop_shared: "Our Shared Culture"
+ GER_habsburg_prop_invicta: "Europa Invicta"
+ GER_habsburg_prop_pax: "Pax Europeana"
+ GER_habsburg_prop_lighthouse: "Lighthouse of Intellectualism"
+ GER_habsburg_prop_source: "Source of Civilization"
+ GER_habsburg_prop_reenlightened: "Re-Enlightened"
+ GER_habsburg_prop_center: "Center of the Earth"
+ GER_habsburg_prop_crimea: "Crimean Triumph"
+ GER_habsburg_prop_vienna: "Spirit of Vienna"
+ GER_habsburg_prop_hoplites: "Hoplites at Thermopylae"
+ GER_habsburg_prop_defenders: "Defenders of Civilization"
+ GER_habsburg_prop_crusades: "Crusades of the North" #sounds kinda ESL-ish, might have to ask someone to adjust, won't do it myself though, lest I mess something up in the vision
+ 
+ ##French Intervention
+ GER_invade_france: "French Intervention"
+ GER_invade_france_desc: "How on Earth did you lose in France?"
+ 
+ ##puppet DECISIONS
+ GER_second_euro_war_peace_deals: "Peace Deals"
+ GER_second_euro_war_peace_deals_desc: "Do them in order(Don't complain if it breaks when you dont follow the list)"
+ GER_habsburg_annex_switzerland: "Reclaim the §YHabsburg Castle§!"
+ GER_italy_release: "Establish the §YKingdom of Two Sicilies§!"
+ GER_england_release: "Establish the §YUnited Anglican Kingdoms§!" 
+ GER_ireland_release: "Establish the §YRealm of Eire§!"
+ GER_scandanavia_release: "Establish the §YGrand Duchy of Scandinavia§!"
+ GER_eastern_europe_release: "Establish the §YEastern European Kingdom§!"
+ GER_balkans_release: "Establish the §YRealm of Constantine§! and §YDanubian Kingdom of Transleithania§!"
+ GER_north_africa_release: "Stage 6"
+ GER_greece_and_turkey_release: "Stage 7"
+ GER_middle_east_release: "Stage 8"
+ GER_russia_release: "Stage 9"
+ GER_kazhak_release: "Stage 10"
+ 
+ ##peace deal events
+ peace_deals.1.t: "The Imperial Restructuring Project"
+ peace_deals.1.d: "The European project has faced a lot of opposition through the entire continent, putting down several radicalist movements that sprung up not long after the humilliating defeat of NATO against Russia and her allies. France narrowly avoided total collapse, barely managing to restore order throughout the country. The same thing cannot be said for Spain and Portugal. The United Kingdom was about to join the CSTO under an oppressive absolutist regime before being stopped by the valiant fighters of the British European Alliance. Poland has been severely humilliated and damaged by the Russian stampede, which ended up dividing the country in four different parts.\n\nThere's nothing to be felt but shame at the sight of Europeans fighting each other, not realizing how powerful they can be if they stand united. To quell unrest, prevent discontent and avoid using valuable and scarce resources to put down revolts within our own territory, we have drafted a plan to divide the Empire into several different domains, each one of them obeying the Emperor while maintaining some degree of autonomy and local identity. This plan not only applies to our own domains, but to the entirety of Europe and other neighboring regions, fully displaying our intents of vanquishing our foes and uniting the entire continent under our banner.\n\nAs the first part of our plan, we've negotiated the peaceful annexation of Switzerland into our domain. The post-war unrest was too much for them to handle by themselves. With their integration into our realm, the Habsburg Castle, the ancestral home of our rulers, returns to their domain."
+ peace_deals.1.a: "There's so much to do."
+ 
+ peace_deals.2.t: "Restoration of the Kingdom of the Two Sicilies"
+ peace_deals.2.d: "Italy has been hard to deal with. The north has been a lot more compliant than the south. The center-right and left wing parties of the north have come to support pan-europeanism after witnessing the real threat that Russia was to the rest of Europe, but the south still remains a bastion of euroskepticism, even going so far as to show some support for Russia and the CSTO.\n\nWe'll keep the north within our central domain, while he south will be reorganized as a different entity, forever settling the north-south divide in Italy. We've chosen to restore the old Kingdom of the Two Sicilies, in order to somewhat appeal to the more conservative and regionalist aspects of their society. Its purpose is to slowly warm up the peoples of southern Italy to the ideas of European solidarity and prepare them for future reintegration into the main realm.\nHowever, we still need to decide who shall be put in charge of it, and that's where we've ended up discovering the drama within the House of Bourbon-Two Sicilies. After the death of Ferdinand Pius, the last uncontested head of the family, a succession dispute began because Prince Carlos married into the Spanish royal family, therefore giving up the claim of his son to the throne of the Two Sicilies based on an agreement that claimed that Spain and the Two Sicilies could never unify. However, the Spanish branch of the family had refuted this, arguing that they could've only be removed from their title if they actually inherited the Spanish throne, something that never ended up happening.\nNow, we have two claimants to the throne: Prince Pedro from the Spanish line and Prince Carlo from the Castrian line. Choosing either one of them wouldn't make any difference, but it's still up to us to finally end this intrafamiliar dispute that has been going on since the early 20th century."
+ peace_deals.2.a: "Long live King Carlo."
+ peace_deals.2.b: "Long live King Pedro."
+ 
+ peace_deals.3.t: "The Windsor Affair"
+ peace_deals.3.d: "The abolition of the British monarchy was arguably a mistake. We can't deny that the Euro Alliance has gone to incredible lengths in the name of Europe and everything it represents, but their rule over Britain has been very unstable considering there's still a very large part of the population who oppose them in favor of the old British political order, with the King as their figurehead. Maybe that's all they need to finally quiet down and return to their ordinary lives. We won't completely undo what the Eurocrats have done in Britain, but we've managed to convince them to restore the monarchy under many conditions.\n\nWe still have to deal with the Windsors, who remain under the custody of the Eurocrat army. There's absolutely no way we'll be bringing Charles back to Buckingham. We have nothing but disdain for traitors like him. His support for Farage's plot to establish authoritarian rule in Britain and bring it closer to Russian is something we simply can't forget, and we'll make sure he continues to serve his time in prison for the crimes he's committed against Europe. However, we can't hold all of the Windsors accountable for the plot. Sure, we can somewhat blame Prince William too, because of his hesitant decision to support his father's involvement in the plot, but what about Prince Harry? Even after fully moving back to England after the collapse of the United States, he still refused to get too involved in British politics and stayed away from the scandal. However, there's another candidate who might be easier to control. Prince George, William's son, is still a child, barely becoming a teenager recently. He's innocent, inexperience, and probably prone to cooperation due to his young age. All he has to do is to sit pretty at Buckingham and make the reactionaries feel a bit better while we continue to manage the island as our vassal state."
+ peace_deals.3.a: "The sun has set, the stars have risen."
+ 
+ peace_deals.4.t: "Eleonore's Emerald Realm"
+ peace_deals.4.d: "Ireland wasn't safe from the post-war storm either. Especially the northern part. That's why they've decided to join us, seeking stability and prosperity under our rule. However, as we reunify the island, we must assess public sentiment about the issue. Northern Ireland has been devastated by the conflict between the IRA and the Ulster guard. It will take us some time to deal with the destruction and make them accept their new reality as a brand new constituent part of Ireland.\n\nThe Realm of Eire needs a ruler, and since Ireland doesn't really have a royal house of its own, it makes sense for us to put a Habsburg in charge of the island. Eleonore, the eldest child of Karl, has been chosen to fulfill this role. She was a  jewellery designer and a modeler before the outbreak of the war, after which she got closer to her family's political endeavours in the federalized European Union.\nDue to the damages it received during the conflict in Northern Ireland, St. Patrick's Cathedral in Northern Ireland couldn't be used to host the coronation, and so, the ceremony was carried out in St. Mary's Cathedral in Dublin, where Eleonore was crowned as Queen Eleanore I of Ireland."
+ peace_deals.4.a: "Go maire sibh an BhanrÃ­on!"
+ 
+ peace_deals.5.t: "Grand Duchy of Scandinavia"
+ peace_deals.5.d: "After careful consideration within our government regarding who should rule the newly formed Grand Duchy of Scandinavia, we have decided that the best man for the job is Frederik X. Being crowned King of Denmark following his mother’s abdication in 2024. Although he was nicknamed “The Party Prince” for his rebellious, celebrity-like lifestyle in the 1990s, he has since matured into a popular highly respected monarch in Europe by raising awareness of modern global issues. Along with his family’s history with the Habsburgs, making him the perfect candidate to serve as ruler."
+ peace_deals.5.a: "Frederik X"
+ 
+ peace_deals.6.t: "Eastern European Kingdom"
+ peace_deals.6.d: "After pushing out the Russians and their CSTO alliance into oblivion from Eastern Europe, we find ourselves able to reestablish an old kingdom that had once been the giant of the East and made Russia quiver under its power. The Polish-Lithuanian Commonwealth was a Catholic great power from the Early Modern period of Europe's years and a federative union between the Poles and Lithuanians, while also ruling over others such as the Ukrainians and Baltic peoples. Now that the Bear has been cast aside, we have the opportunity to create a new, "modern" union of this old kingdom, which shall be known as the Eastern European Kingdom. Our advisors have put together a list of candidates to choose from, but our great Emperor Karl von Habsburg has whittled the list down to three potential candidates.\n\nThe most obvious and safe choice is to offer Prince Karol Czartoryski the reestablished throne of Eastern Europe. His name alone is linked to the Czartoryski noble family, which were a Polish princely family that formed a powerful faction within Polish nobles known as the Familia. These connections alone make him have the strongest claim to the throne, as well as him getting full backing from the Spanish royal family and the House of Orléans.He does suffer from some scrutiny by the Polish people for selling his family art collection to the Polish state in 2016, but that isn't a major concern for us.\n\nAnother potential claimant is Alexander Prinz von Sachsen-Gessaphe, who is a German businessman and once nephew before becoming the adopted son and claimed heir of Maria Emanuel, Margrave of Meissen. He assumed the title as Head of the Royal House of Saxony under the Saxe-Gessaphe name, but his claim was given trouble by his family which later led to his downfall and loss of the claim. While he is enthusiastic and promises to be a competent leader for the kingdom, there would be some backlash to his nationality, where the Poles, Lithuanians, and Ukrainians wouldn't want to be under the thumb of a German.\n\nThe third and last option was a surprise to many. The Emperor himself has floated the idea of his daughter, Gloria Habsburg, to take back the Habsburg claim on the throne and rule the Eastern European Kingdom as its Queen. While the princess has matured ever since she escaped the horrors of the Second American Civil War, many believe she is simply not adequate to claim the throne, or even have enough legitimacy to do so. Whispers about the potential nepotism involved spread amongst the advisory council. Gloria is a kind soul who's championed various causes for Europe and is a fine visual artist, but it will be a task she may not enjoy.\n\nWe now await our Emperor's final choice."
+ peace_deals.6.a: "Alexander von Sachsen-Gessaphe"
+ peace_deals.6.b: "Adam Karol Czartoryski"
+ peace_deals.6.c: "Gloria Habsburg"
+ 
+ peace_deals.7.t: "Realm of Constantine and Danubian Kingdom of Transleithania"
+ peace_deals.7.d: "The former lands of the great Byzantine Empire are now secured under our flag, we now must make a decision on what shall be established in its wake. We will establish two kingdoms in its stead, The Realm of Constantine in former Greece and the Danubian Realm of Translethania in the Balkan region. For who shall rule over these realms we have selected the Son of Karl Von Habsburg and famed Race Car driver Ferdinand Habsburg in Translethania and Pavlos, Head of the now resurrected Greek Royal House and now king of the Realm of Constantine."
+ peace_deals.7.a: "Ferdinand Habsburg-Lothringen and Pavlos of Greece"
+
+ 
+ ##cosmetics for all the puppets
+  
+ GER_color_Habsburg: "European Empire"
+ GER_color_Habsburg_DEF: "the European Empire"
+ GER_color_Habsburg_ADJ: "European"
+ 
+ ITA_Imperial_Council_party_long: "Imperial Council"
+ ITA_Imperial_Council_party: "Imperial Council"
+ ITA_Imperial_council_leader: "Imperial Council"
+ 
+ ITA_Imperial_Council: "Kingdom of the Two Sicilies"
+ ITA_Imperial_Council_DEF: "the Kingdom of the Two Sicilies"
+ ITA_Imperial_Council_ADJ: "Sicilies"
+ 
+ IRE_Imperial_Council_party_long: "Imperial Council"
+ IRE_Imperial_Council_party: "Imperial Council"
+ IRE_Imperial_Council_leader: "Imperial Council"
+ 
+ IRE_Imperial_Council: "Realm of Eire"
+ IRE_Imperial_Council_DEF: "the Realm of Eire"
+ IRE_Imperial_Council_ADJ: "Eire"
+ 
+ ENG_Imperial_Council_party_long: "Imperial Council"
+ ENG_Imperial_Council_party: "Imperial Council"
+ ENG_Imperial_council_leader: "Imperial Council"
+ 
+ ENG_Imperial_Council: "United Anglican Kingdoms"
+ ENG_Imperial_Council_DEF: "the United Anglican Kingdoms"
+ ENG_Imperial_Council_ADJ: "Anglican"
+ 
+ FIN_Imperial_Council_party_long: "Imperial Council"
+ FIN_Imperial_Council_party: "Imperial Council"
+ FIN_Imperial_Council_leader: "Imperial Council"
+ 
+ FIN_Imperial_Council: "Grand Duchy of Scandinavia"
+ FIN_Imperial_Council_DEF: "the Grand Duchy of Scandinavia"
+ FIN_Imperial_Council_ADJ: "Scandinavia"
+ 
+ POL_Imperial_Council_party_long: "Imperial Council"
+ POL_Imperial_Council_party: "Imperial Council"
+ POL_Imperial_Council_leader: "Imperial Council"
+ 
+ POL_Imperial_Council: "Commonwealth of the Four Nations"
+ POL_Imperial_Council_DEF: "the Commonwealth of the Four Nations"
+ POL_Imperial_Council_ADJ: "Commonwealth"
+ 
+ HUN_Imperial_Council_party_long: "Imperial Council"
+ HUN_Imperial_Council_party: "Imperial Council"
+ HUN_Imperial_Council_leader: "Imperial Council"
+ 
+ HUN_Imperial_Council: "Danubian Kingdom of Transleithania"
+ HUN_Imperial_Council_DEF: "the Danubian Kingdom of Transleithania"
+ HUN_Imperial_Council_ADJ: "Danubian"
+ 
+ ALG_Imperial_Council_party_long: "Imperial Council"
+ ALG_Imperial_Council_party: "Imperial Council"
+ ALG_Imperial_Council_leader: "Imperial Council"
+ 
+ ALG_Imperial_Council: "Margraviate of North Africa"
+ ALG_Imperial_Council_DEF: "the Margraviate of North Africa"
+ ALG_Imperial_Council_ADJ: "Margraviate of North Africa"
+ 
+ GRE_Imperial_Council_party_long: "Imperial Council"
+ GRE_Imperial_Council_party: "Imperial Council"
+ GRE_Imperial_Council_leader: "Imperial Council"
+ 
+ GRE_Imperial_Council: "Realm of Constantine"
+ GRE_Imperial_Council_DEF: "the Realm of Constantine"
+ GRE_Imperial_Council_ADJ: "Constantine"
+ 
+ SOV_Imperial_Council_party_long: "Imperial Council"
+ SOV_Imperial_Council_party: "Imperial Council"
+ SOV_Imperial_Council_leader: "Imperial Council"
+ 
+ SOV_Imperial_Council: "Realm of Kievan' Rus"
+ SOV_Imperial_Council_DEF: "the Realm of Kievan' Rus"
+ SOV_Imperial_Council_ADJ: "Kievan' Rus"
+ 
+ #KAZ_Imperial_Council_party_long: "Imperial Council"
+ #KAZ_Imperial_Council_party: "Imperial Council"
+ #KAZ_Imperial_Council_leader: "Imperial Council"
+ 
+ KAZ_Imperial_Council: "Kazakh-Volga Mandate"
+ KAZ_Imperial_Council_DEF: "the Kazakh-Volga Mandate"
+ KAZ_Imperial_Council_ADJ: "Kazakh-Volga Mandate"
+ 
+ ISR_Imperial_Council_party_long: "Imperial Council"
+ ISR_Imperial_Council_party: "Imperial Council"
+ ISR_Imperial_Council_leader: "Imperial Council"
+ 
+ ISR_Imperial_Council: "Kingdom of Jerusalem"
+ ISR_Imperial_Council_DEF: "the Kingdom of Jerusalem"
+ ISR_Imperial_Council_ADJ: "Jerusalem"
+ 
+ GEO_Imperial_Council_party_long: "Imperial Council"
+ GEO_Imperial_Council_party: "Imperial Council"
+ GEO_Imperial_Council_leader: "Imperial Council"
+  
+ GEO_Imperial_Council: "Caucasian Viscounty"
+ GEO_Imperial_Council_DEF: "the Caucasian Viscounty"
+ GEO_Imperial_Council_ADJ: "Caucasian"
+ 
+ IRQ_Imperial_Council_party_long: "Imperial Council"
+ IRQ_Imperial_Council_party: "Imperial Council"
+ IRQ_Imperial_Council_leader: "Imperial Council"
+ 
+ IRQ_Imperial_Council: "Zagros Democratic Republic"
+ IRQ_Imperial_Council_DEF: "the Zagros Democratic Republic"
+ IRQ_Imperial_Council_ADJ: "Zagros"
+ 
+ KUW_Imperial_Council_party_long: "Imperial Council"
+ KUW_Imperial_Council_party: "Imperial Council"
+ KUW_Imperial_Council_leader: "Imperial Council"
+ 
+ KUW_Imperial_Council: "Margraviate of Hormuz"
+ KUW_Imperial_Council_DEF: "the Margraviate of Hormuz"
+ KUW_Imperial_Council_ADJ: "Hormuz"
+ 
+ UAE_Imperial_Council_party_long: "Imperial Council"
+ UAE_Imperial_Council_party: "Imperial Council"
+ UAE_Imperial_Council_leader: "Imperial Council"
+ 
+ UAE_Imperial_Council: "Abu-Dhabi"
+ UAE_Imperial_Council_DEF: "the Abu-Dhabi"
+ UAE_Imperial_Council_ADJ: "Abu-Dhabi"
+ 
+ YEM_Imperial_Council_party_long: "Imperial Council"
+ YEM_Imperial_Council_party: "Imperial Council"
+ YEM_Imperial_Council_leader: "Imperial Council"
+ 
+ YEM_Imperial_Council: "Margraviate of Aden"
+ YEM_Imperial_Council_DEF: "the Margraviate of Aden"
+ YEM_Imperial_Council_ADJ: "Margraviate of Aden"
+ 
+ SAU_Imperial_Council_party_long: "Imperial Council"
+ SAU_Imperial_Council_party: "Imperial Council"
+ SAU_Imperial_Council_leader: "Imperial Council"
+ 
+ SAU_Imperial_Council: "Kingdom of Saudi Arabia"
+ SAU_Imperial_Council_DEF: "the Kingdom of Saudi Arabia"
+ SAU_Imperial_Council_ADJ: "Saudi Arabia"
+ 
+ OMA_Imperial_Council_party_long: "Imperial Council"
+ OMA_Imperial_Council_party: "Imperial Council"
+ OMA_Imperial_Council_leader: "Imperial Council"
+ 
+ OMA_Imperial_Council: "Muscat"
+ OMA_Imperial_Council_DEF: "the Muscat"
+ OMA_Imperial_Council_ADJ: "Muscat"
+ 
+ HOU_Imperial_Council_party_long: "Imperial Council"
+ HOU_Imperial_Council_party: "Imperial Council"
+ HOU_Imperial_Council_leader: "Imperial Council"
+ 
+ HOU_Imperial_Council: "Yemen"
+ HOU_Imperial_Council_DEF: "the Yemen"
+ HOU_Imperial_Council_ADJ: "Yemen"
+  
+ LBA_Imperial_Council_party_long: "Imperial Council"
+ LBA_Imperial_Council_party: "Imperial Council"
+ LBA_Imperial_Council_leader: "Imperial Council"
+ 
+ LBA_Imperial_Council: "Cyrenaica"
+ LBA_Imperial_Council_DEF: "the Cyrenaica"
+ LBA_Imperial_Council_ADJ: "Cyrenaica"
+
+ #Ideologies and Parties
+ GER_pan_european_liberalism: "Pan-European Democracy"
+ GER_pan_european_conservatism: "Pan-European Conservatism"
+ aristocratic_democracy: "Aristocratic Democracy"
+ aristocratic_democracy_desc: "\n\n\n\n£GFX_ideology_aristocratic_democracy_desc\n\n\n\n\n\nImagine a world filled with elitism and hierarchy. Not that close yet not that far either.\n\nA theoretical concept now being put into practice, §YAristocratic Democracy§! is a collection of Classical Western thoughts that prize the idea of noble individuals elected for office by citizens who believe those individuals should help form an elite class distinct from themselves. Leadership is to be held by the privileged, educated, or wealthy that aim to ensure stability and virtue. Capitalism is to be encouraged with long-term planning and preservation of individual means of production. Reverences for the past are to be emphasized often to remind people of the great accomplishments by past individuals and their culture’s triumphs.\n\nThose who follow this dogma are hostile to the modern thoughts that portray individuals as inherently sinful, corrupt, and a danger to society. They see the collectives as the true danger, for fears of a tyranny of the majority and electoral despotism. Egalitarian democracy in their eyes have failed to provide true equality under the law. By ensuring a meritocracy that selects the best rather than popular to make decisions, this accomplishes the Greek philosopher Aristotle’s dreams where only the most qualified and wise individuals should govern to ensure public good. The only question now is who gets to decide the metrics of such competence." 
+ GER_peu_party: "PUE"
+ GER_peu_party_long: "International Paneuropean Union"
+ GER_habsburg_party: "House of Habsburg"
+ GER_habsburg_party_long: "House of Habsburg-Lorraine"
+
+ #Superevents
+
+ GER_habsburg_war_super_title: "Final Crusade"
+ GER_habsburg_war_super_text: "\"...only a nation, only a strong continent has a chance of survival, one that sacrifices the comfort of the moment for the great national needs of defence.\" - Otto von Habsburg"
+ GER_habsburg_war_super_button: "For Europe, I Unsheathe my sword"
+ GER_habsburg_victory_super_title: "Pax Europaea"
+ GER_habsburg_victory_super_text: "\"Europa, progredere.\" - Otto von Habsburg"
+ GER_habsburg_victory_super_button: "Deo favente"
+
+
+
+ Habsburg.1.t: "On the Topic of a certain Sebastian Kurz"
+ Habsburg.1.d: "In some more surprising news in Austrian Politics, disgraced Chancellor Sebsatian Kurz has made his attempt to come back into political life.\n\nHe seeks a place back into public life as he makes his rounds running as a MEP.\n\nSome still don't trust the former Chancellor after the scandalous Ibiza Affair and the disastrous cabinet following his 2021 chancellorship.\n\nHowever some believe someone with a combination of both his youth and his experience make him a good candidate. The decision now lies on whether or not we allow Kurz back into European Politics and allow him a potential place in power.\n\nWhile this may lead to controversy and objections by our more moderate politicians more radicals use him as a vocal peace in the wider conservative movement in Austria."
+ Habsburg.1.a: "We don't need that fool here anymore!"
+ Habsburg.1.b: "A Former Chancellor may be what we need."
+
+ Habsburg.2.t: "Habsburg pledges candidacy for President"
+ Habsburg.2.d: "In a move that has made shockwaves throughout the current political landscape, Karl von Habsburg has thrown his hat into the ring in the election for President of the European Parliament, amidst a series of rumours that he would kickstart a campaign.\n\nWhile most know him for being the head of the House of Habsburg, he has also been a major proponent of Pan-Europeanism, since even before the end of the Cold War, having been president of the Austrian branch of the Paneuropean union since 1986.\n\n\"For too long, the ghost of old nationalisms have haunted our continent,\" von Habsburg declared in a speech in Vienna, standing before the flag of the EU.\n\n\"We forged a peace through economic union, then a political one. Now, amidst Russia's shadow, we must complete the Paneuropean project. We are not just a federation of economies, but a common civilization. I believe my family's history, one so intertwined with Europe's own tapestry, uniquely positions me to speak to that shared identity.\""
+ Habsburg.2.a: "Get that archaic symbol out of here."
+ Habsburg.2.b: "Let him speak."
+
+ Habsburg.3.t: "Habsburg elected President of the European Parliament"
+ Habsburg.3.d: "Shocking news from Brussels as Karl von Habsburg, who was long considered a political outsider, has been elected as the President of the European Parliament in the first election held since the union was federalised in the wake of Russia's victory in the European war.\n\nThis news has been met with both celebration and caution across the Union, with some arguing that Europe now needs a strong leader in a time of crisis that would also strengthen the European experiment, while others have warned that this is a return to a more archaic form of governance, that von Habsburg will use his position of privilege to go against European values.\n\nIn his first statement as President-Elect, von Habsburg emphasised the need for unity, and that he would work as a President for all Europeans, with the dream of building a more perfect, resilient union that would work together as a nation of equals, one that would hopefully reclaim the East."
+ Habsburg.3.a: "The European Union is not yet the whole of Europe."
+
+ Habsburg.4.t: "The Archangel Conspiracy"
+ Habsburg.4.d: "In recent days, a crisis has rocked Brussels as investigative reports have unearthed an alleged conspiracy, codenamed \"Operation Archangel\" by its ringleaders, with the expressed aim of crowning Karl von Habsburg as a king.\n\nAccording to leaked documents and confidential sources, a clandestine network of high-ranking military officers from the European army, as well as several conservative MEPs have collaborated in order to lay the groundwork for a coronation of von Habsburg, re-establishing the European Union as a constitutional monarchy.\n\nWhen asked about the reports, the President's office has issued a furious denial of any knowledge of the conspiracy, deeming the allegations a baseless and defamatory fabrication by the opposition.\n\nRegardless, many in the European Parliament have already demanded a special prosecutor, and the immediate suspension of all those involved, including von Habsburg himself.\n\nWith this news, many have spread rumours that this could prove to be the newly elected President's undoing."
+ Habsburg.4.a: "At least their hearts were in the right place."
+ Habsburg.4.b: "Are you kidding me? No way."
+
+ Habsburg.5.t: "Coronation of Karl Von Habsburg"
+ Habsburg.5.d: "In what domestic and foreign observers have deemed a historic moment for the fate of Europe, Karl von Habsburg was crowned in St Stephen's Cathedral in Vienna to a crowd of MEPs, military officials, other political leaders, and foreign dignitaries who have come to witness the coronation of Europe's first ever king.\n\nWhile many have condemned this move as a move towards autocracy and a betrayal of the values on which the Union was founded on, others have outlined von Habsburg's strong commitment not just to a united Europe, but also democracy, especially in a time where many have been continuously reminded by the threat of Russia.\n\nAs the newly crowned King left the cathedral via a royal procession, he was greeted by crowds consisting of citizens from across the Union.\n\nAny protestors, naturally of course, were diverted far away from the cathedral, or were arrested for disturbing the peace."
+ Habsburg.5.a: "A king for a new age."
+
+ Habsburg.6.t: "Election of a Minister-President"
+ Habsburg.6.d: "Following the coronation of Karl von Habsburg, the role of Minister-President has been left vacant, leading to an election to be called, which has seen several candidates launch their campaigns.\n\nTo many, especially in Benelux, the choice is obvious: the liberal conservative Jean-Claude Juncker, a seasoned politician from Luxembourg who has focused on embodying Christian democratic values on the European stage.\n\nHis main rival is Croatian Pavo Barisic, who has gained attention through his focus on defending European sovereignty in contrast to Juncker's milder message.\n\nTwo other candidates have also gained attention, namely the progressive Raphaël Glucksmann, seen largely as a political outsider, but one that has gained a lot of supporters with his energetic social justice-focused campaign.\n\nIn addition, Svenja Hahn, a tech-savvy politician has positioned herself as a return to neoliberal economics and values.\n\nRegardless, whoever wins the election, they will define the path for Europe."
+ Habsburg.6.a: "Elect Jean-Claude Juncker."
+ Habsburg.6.b: "Elect Pavo Barisic."
+ Habsburg.6.c: "Elect Raphaël Glucksmann."
+ Habsburg.6.e: "Elect Svenja Hahn."
+
+ Habsburg.7.t: "A meeting with the Pope"
+ Habsburg.7.d: "Today, King von Habsburg visited the Vatican in a diplomatic visit, having met privately with his Holiness for over an hour.\n\nObservers have noted that this would likely entail an alliance between the monarchy and church, certifying the two institutions as the political and spiritual hearts of the new Europe respectively.\n\nVatican spokesmen released a brief statement highlighting the pair's conversation on promoting Christian values, the family, and the plight of those outside the Union's borders in the east.\n\nThe President's office echoed this, adding that they also discussed 'the importance of historical continuity and ethical foundations in a technological age.'\n\nAlthough no treaties or formal proclamations have been made, the symbolism of their meeting has been potent, with the sigh of a Habsburg and Pope symbolising a step forward in the new monarchy's consolidation of power."
+ Habsburg.7.a: "Service is deeply in Habsburg genes."
+
+ Habsburg.8.t: "Faith on the Lord"
+ Habsburg.8.d: "Luka woke up to the grey sunlight shining from his window. The soldier without his war blinked his drowsiness away as he rose from his bed. He looked to his bedside table to look at the portrait of him and his wife along with his two boys. He then looked on to a bitter emptiness as he was met without their presence. As Luka got up to get prepared he was reminded of that day. Death had rained from above, mercilessly slaughtering his creed and flock. His soul was trapped in a burrow of sorrow. His family had vanished in the blink of an eye, and the Russian artillery left nothing but a bottomless hole in the edge of the street, the exact same spot where he had always parked his car for more than ten years.\n\nIt had been almost a month since Luka had stepped out of his house, let alone his room. Sunshine burned his eyes; light beams pierced through his pupils like needles. The pain helped clear his mind and vision. As his sight cleared, he could see a golden dome and a cross from afar. Cruch, the lord’s house. He was never a religious man, but something or someone had pulled him towards it. It was more grandiose than he ever could have imagined. The building was carefully constructed by ancient architects and stonemasons with limestone and granite.\n\nHe sat down in the front row of the church, staring at the statue of crucified Jesus Christ. A million memories raced through his head. He had a long history with this place. His wedding ceremony was held here, all of his children were baptised here, and even he himself was baptised in this church, in the same holy water. All his life’s happiest moments had occurred here. And now, he had returned, back to the lord's embrace."
+ Habsburg.8.a: "Amen."
+
+ Habsburg.9.t: "Global Attention"
+ Habsburg.9.d: "Last night, King von Habsburg hosted a ball, inviting leaders from across the world to a grand banquet in the Schönbrunn Palace, a symbolic location due to its former role as the summer residence of the Habsburgs.\n\nHe, alongside the Queen Regent, greeted several foreign dignitaries.\n\nIn a carefully calibrated speech, the King reiterated the need for unity in an increasingly unstable world, with conflicts in the past few years, while positioning Europe as a potential global leader under the monarchy.\n\nCommentators have pointed out that the King may also be trying to elicit sympathy from other nations not just to build up its global standing, but to also gain support for a potential invasion against Russia.\n\nTo many, it has been no secret that everyone in the halls of European power has yearned to retake Eastern Europe from the Russians.\n\nAnd to the King, should he succeed in this mission, he will cement himself as a legendary ruler for years to come."
+ Habsburg.9.a: "It's more than just pageantry."
+
+ Habsburg.10.t: "Crusaders of Today"
+ Habsburg.10.d: "The air inside the old Bundeswehr gymnasium in Regensburg was thick with the smell of sweat, gun oil, and incense.\n\nThe soldiers, kneeling on the cold concrete, were not looking at their new FAMAS-G3 hybrid rifles, but at the large iron cross bolted to thr wall.\n\nTheir instructor, a gaunt former French Foreign Legion sergeant who had lost an eye in the Siege of Bucharest, moved among them, his voice a low monotone.\n\n\"Today, you're not here to pay, or for patriotism, those are concepts of the old world.\" He stated.\n\n\"You're here because God, in his mercy, preserved our Union when the Russians ravaged our lands. They took Kyiv, Prague, countless more cities, all while desecrating our cathedrals.\"\n\nHe stopped before a young recruit from the Rhineland, whose eyes were fixed on a small icon of Saint Maurice taped to his rifle's stock.\n\n\"Your anger is holy. Your hatred is sacred. But it must be focused, like a lance.\"\n\nThe training that followed was brutal, a fusion of modern urban combat drills and a monk's discipline.\n\nBreaks were spent in silent prayer or listening to recordings of Karl II's address from Vienna, his call for a \"new holy defense of Christendom.\"\n\nRegardless of their internal thoughts, their outward morale was unshakable, their purpose absolute, and Europe's High Command watched them with a potent mix of awe and profound unease."
+ Habsburg.10.a: "Holy devotion goes a long way."
+
+ Habsburg.11.t: "Formation of the Imperial Guard"
+ Habsburg.11.d: "In a move announced via a press release from the Berlaymont, King von Habsburg has formally established the Imperial Guard, a continent-wide extensive security and ceremonial unit.\n\nThe official release states that the new unit will consolidate several pre-existing protection and protocol details, including the King's already own personal security, security in and around the European Commission, and the personnel that handles flag ceremonies.\n\nThe Imperial Guard's dark blue units have already drawn commentary, both praiseworthy and critical, with some arguing that their incorporation of European star patterns and colors lends a formal, and united flair, while others argue that this is a waste of funds that could be used elsewhere.\n\nNevertheless, despite some voicing their discontent, the first detachment of the Imperial Guard will take up its first duties early next week, a new, quiet presence in the halls of European power."
+ Habsburg.11.a: "An old guard for the modern day."
+
+ Habsburg.12.t: "Clash of the Ages"
+ Habsburg.12.d: "Europe is at war again.\n\nFrom the historic Hofburg Chapel, King von Habsburg announced to the world the beginning of military operations against Russia, with the express aim of retaking Central and Eastern Europe.\n\n\"For years, we have watched. We have negotiated. We have hoped,\" he began, the weight of history in his words.\n\n\"But the darkness in the East has not receded. The oppression of our brethren in countries such as Romania and Poland has only deepened, and their cry for deliverance is a prayer we can no longer ignore.\"\n\nHe framed the conflict not as a war of conquest, but as a sacred obligation.\n\n\"This is not a campaign of a nation, but of a civilization. It is a duty we owe to the legacy of our forefathers, who, across centuries, defended this continent's soul. We take up this heavy mantle not with relish, but with resolve. We go forth to reclaim what was stolen, to restore the light where shadows have fallen. May God guide our hands in this just and necessary endeavor.\""
+ Habsburg.12.a: "To Moscow! For Europa!"
+
+ Habsburg.13.t: "Pax Europaea"
+ Habsburg.13.d: "In a restrained, but ultimately victorious speech from the ancient steps of Prague Castle, King von Habsburg announced the surrender of the last Russian troops, bringing an end to the Second European War.\n\nNow tasked with ruling over a united continent, King von Habsburg brought up references to the Habsburg legacy, while also promising equality and freedom to Central and Eastern Europe, as well as an extensive period of reconstruction to restore pre-1EW conditions.\n\nIn addition, he also paid tribute to the fallen, calling the cost \"a permanent scar on Europe's soul,\" and warned that the victory was not for glory, but for responsibility.\n\n\"We have not won an empire, but have reclaimed our family.\"\n\nAlready, citizens have taken to the streets celebrating the liberation of the East, and the birth of a new golden age.\n\nBut to Karl von Habsburg, this was personal. After so long, he had fulfilled his father: Otto von Habsburg's dream of a united Europe."
+ Habsburg.13.a: "United under the Crown at last."
+ 
+ Habsburg.16.t: "Holy Crusade"
+ Habsburg.16.d: "How much longer can we endure and watch Jews and Arabs fighting for the land that God himself bequeathed to the people of Europe? Did he really want the Holy Land to be owned by barbarians and those who know nothing about true holiness? The moment has come to end this. Our glorious ancestors went through 9 crusades to Jerusalem in the name of Christ, but luck slipped out of their hands. We will not allow their mistakes. The last, tenth crusade begins here and now. Ave Maria!"
+ Habsburg.16.a: "A Great Crusade!"
+ 
+ Habsburg.17.t: "It Starts"
+ Habsburg.17.d: "The War to Reclaim the Holy Lands, and of course the oil therein, officially begins. We have no need for Baathists, Zionists, in this Europe of Nations the Crown recognizes fealty and civic duty alone. Ethnonationalism is the antithesis not just to Europe, but to God.\n\nFor this we will smite those occupiers of ancient Christian lands and Roman provinces long lost to invaders and heresy. We return the favor at long last. For if the House is not Habsburg, and this Empire is not Holy, and it is not Roman, then surely it will be with this last mighty sweep!"
+ Habsburg.17.a: "Gott, Freiheit, und Kaiser! "
+ 
+ Habsburg.18.t: "The Treaty of Brussels"
+ Habsburg.18.d: "Today representatives across the Union met at Brussels to attend a crucial vote that will determine the future of the European Empire. Karl von Habsburg, acting as president of the European Commission, and acting monarch of the European Empire; spoke to the servants of Europe on the legislation.\n\nThis legislation; the treaty of Brussels will reorganize the European Union into a constitutionally guaranteed monarchical system, in which the Habsburg lineage will be restored, and titled, land, and property restored to the heirs of the throne. Along with this, the expansion of Europes borders will see reorganizing, from commissions into duchies, kingdoms, and territories. European officials passed the resolution with a moderate majority, finally restoring dignity to our once disgraced continent."
+ Habsburg.18.a: "Nice"
+ 
+ Habsburg.19.t: "The Age of Corporate Lordship"
+ Habsburg.19.d: "Today the Imperial Council convened in Vienna to consider legislation that will transform the very foundations of European economic life. Under the guiding vision of House Habsburg, representatives of commerce, labor, and the nobility gathered to hear the proclamation of corporate lordship. A new economic order that binds industry to tradition, duty, and service. This new model shall align work and production with feudal customs of mutual obligation, melding the vigor of markets with the dignity of hierarchy that once defined our continent's greatness. Offices shall become courts and corporations shall become the lordships of the modern age. In passing this resolution with resounding approval, Europe steps boldly into a future where prosperity flows through loyal service and ordered governance."
+ Habsburg.19.a: "Into the Future"
+ 
+ Habsburg.20.t: "Imperial Oath of Arms" 
+ Habsburg.20.d: "This morning at the Imperial Armory in Brussels, officers and enlisted of the European Army assembled beneath banners of gold and azure to take an oath unprecedented in our age. In a ceremony presided over by the Emperor, the soldiers pledged their allegiance not to a commission nor to an assembly but to the bloodline of House Habsburg and the enduring European Empire.\n\nThe oath binds every regiment, every fleet, and every air wing directly under the crown's command, ensuring that the instruments of war shall obey one unified will in defense of our realm. With voices raised and hearts sworn, Europe's legions have embraced their imperial destiny and stand ready to uphold the glory of the Empire for all generations."
+ Habsburg.20.a: "Take the Oath"
+ 
+ Habsburg.21.t: "Markets in the European sense" 
+ Habsburg.21.d: "In response to the economic strains left by the long war with Russia, the Council of Trade and Commerce met to enact sweeping reforms meant to invigorate competition across the continent. Under proposals championed by the Emperor's economic advisors, outdated corporate regulations were dissolved and the markets were opened to new ownership structures rooted in accountability and loyalty to the realm.\n\nToday shares of former state enterprises and monopolies were sold to both private citizens and noble houses loyal to the Empire, creating a vibrant network of stakeholders whose fortunes rise with Europe's prosperity. The restructuring has been hailed as a bold affirmation of free enterprise tempered by order and tradition that will secure economic strength in this new age."
+ Habsburg.21.a: "Stonks"
+ 
+ Habsburg.22.t: "The Unification of Europe" 
+ Habsburg.22.d: "Representatives of the arts, education, and civic life gathered in Strasbourg to celebrate the adoption of policies that will foster a pan-European culture guided by the values of mutual respect, shared heritage, and enlightened cooperation. Through festivals, shared curricula, and cultural exchanges, the continent shall embrace unity of spirit as strongly as it has embraced unity of law and arms.\n\nToday marks the first of many gatherings where citizens from across Europe stood together beneath the enduring emblem of the Empire and pledged to uphold a culture that welcomes diversity, cherishes its traditions, and strengthens the bonds that tie all Europeans to one destiny. In this great renewal, the barriers that once separated nations shall give way to mutual understanding and common pride."
+ Habsburg.22.a: "Europe United"
+ 
+ Habsburg.23.t: "Pax Europa" 
+ Habsburg.23.d: "With war concluded and Europe firmly triumphant upon the global stage, Emperor Karl Von Habsburg addressed the continent from the palace balcony in Vienna before a sea of citizens and banners. He spoke of an age restored, of alliances reforged, and of the flourishing peace born from sacrifice and unity. In every field and market town, life now reflects a Europe confident in its purpose.\n\nFrom the scholar's lecture hall to the merchant's stall, from the artisan's workshop to the senate floor, the values of order, tradition, and collective destiny shape daily life. The European Empire stands as the guiding light of civilization, its people secure in the knowledge that their culture, their history, and their future have been safeguarded, and thus begins the era of the European-centric order that shall endure beyond the measure of generations."
+ Habsburg.23.a: "Thank You for Playing - TFX Habsburg Team"
+ 
+ Habsburg.24.t: "Ledgers and Oaths" 
+ Habsburg.24.d: "Each morning the office opens with a brief oath, spoken softly and without ceremony, affirming loyalty to company, lordship, and crown. The businessman recites the words automatically before taking his seat beneath portraits of shareholders and titled patrons who own stakes in the firm. Profits are steady, markets predictable, and advancement assured so long as one remains reliable and compliant.\n\nRegulations no longer burden his work, yet every decision is quietly observed, logged, and assessed. Success brings privileges, invitations, and favor, while failure brings reassignment rather than dismissal. He enjoys comforts his parents never knew, but finds himself careful with language, cautious with ambition. In this Europe opportunity is abundant, but it is never free, and prosperity carries the weight of permanent obligation."
+ Habsburg.24.a: "Prosperity at it's Finest"
+ 
+ Habsburg.25.t: "Cities Reforged" 
+ Habsburg.25.d: "Each year the skyline changes a little more. Old administrative blocks are stripped of their insignia and rebuilt as corporate halls, their facades clad in glass and stone carved with heraldry both ancient and new. Public squares are widened, renamed, and watched, framed by banners bearing the symbols of companies and houses that now share responsibility for the city's order.\n\nThe streets are cleaner, transit more efficient, and housing assigned with careful precision. Neighborhoods no longer decay, but they no longer grow freely either. Citizens adjust their routines around construction schedules and ceremonial closures, learning which routes are preferred and which are quietly discouraged. Life improves in measurable ways, yet the city feels less spontaneous, shaped not by chaos or choice but by deliberate design, steady, permanent, and impossible to ignore."
+ Habsburg.25.a: "New City, New Life"
+ 
+ Habsburg.26.t: "Weight of the Crown" 
+ Habsburg.26.d: "Karl von Habsburg sat alone in his office long after the chambers have emptied, the lights of Brussels stretching endlessly beyond the window. The treaty lies signed upon the desk, its printed ink long dried and passed between hands. Its consequences already unfolding across the continent. He thinks of constitutions discarded, titles restored, and a Europe reshaped not by force alone but by deliberate will. History watches quietly, as it always does.\n\nHe tells himself this was necessary. That democracy had hollowed itself out, that committees replaced responsibility, that no one truly ruled and so no one was accountable. A crown, at least, bears weight. If order must be imposed, then better it be guided by tradition than drift into decay. Rising from his chair, Karl convinces himself that doubt is not weakness, but proof that the burden has chosen its bearer wisely…"
+ Habsburg.26.a: "Hmm..."
+ 
+ Habsburg.27.t: "The Clause Coronation" 
+ Habsburg.27.d: "The justification was procedural, almost mundane. Under Article 352 of the Treaty on the Functioning of the European Union, the Union retains the authority to adopt measures necessary to attain its objectives where the Treaties have not provided the required powers…\n\nToday that determination was made. In a ceremony framed as legal confirmation rather than spectacle, Karl von Habsburg was crowned Emperor of Europe, his authority ratified not by revolution but by procedure. The crown was placed upon his head beneath the language of law and precedent, and the moment passed with quiet inevitability. By the letter of the constitution, Europe had always allowed for this outcome. Only now did it realize the clause had been written for him."
+ Habsburg.27.a: "Destiny has Arrived"
+ 
+ Habsburg.28.t: "Managed Representation" 
+ Habsburg.28.d: "Debate over Europe's voting system had lingered for years, burdened by low turnout, fragmented mandates, and results that produced paralysis rather than governance. Following the constitutional transition, legal scholars and commissioners convened to address what they termed a crisis of representation rather than participation. The conclusion was unanimous. The old mechanisms no longer reflected the realities of the Empire.\n\nUnder the new reforms, voting eligibility and weight are recalibrated to favor civic contribution, professional standing, and demonstrated loyalty to the constitutional order. Elections will continue, but their purpose has been clarified. to guide rather than to obstruct. Officials insist the reforms preserve democracy while protecting stability, and for most citizens the process feels unchanged. The ballot remains. Only its meaning has shifted."
+ Habsburg.28.a: "Huh"
+ 
+ Habsburg.29.t: "A Spiritual Renewal" 
+ Habsburg.29.d: "Across the continent, Europeans have spoken of a quiet emptiness settling over European public life, a loss not of material struggle, but of shared moral language. In response, the Empire has announced initiatives aimed at revitalizing Europe's Christian heritage as a cultural and ethical foundation rather than a mandate of doctrine. Cathedrals are restored, holidays restored, and theological study encouraged as part of the continent's historical identity. Other faiths remain protected under law, their communities assured of tolerance and autonomy. Yet Christianity is presented as Europe's common inheritance, a thread binding past to present rather than a boundary excluding others. For many citizens the change feels subtle, almost comforting. Faith does not return by force, but by invitation, gently woven back into the rhythm of daily life."
+ Habsburg.29.a: "Amen"
+
+ Habsburg_news.1.t: "War Ignites in Europe Once More"
+ Habsburg_news.1.d: "The whole world holds its collective breath as total war ravages across the European Continent once more. This time, between the Collective Defence Treaty Organization, which consists of the triumphant Russian Federation and its Eastern Bloc of the 21st century, carved up by Dimitry Medvedev during the previous European War, and its resurgent adversaries, the newly federalized European Union with a twist: a European Empire.\n\nEver since the defeat of NATO after the First European War, Western Europe has been thrown into a near state of chaos and anarchy. But from the ashes, Volt Europa won snap elections in Germany, soon voting to federalize the European Union forcefully. But shocking to many, the leadership of the European Union was replaced by none other than Karl Von Habsburg, proclaiming a European Empire, and now he has fulfilled the wishes of the great Otto Von Habsburg, who wished to see Europe united.\n\nKarl Von Habsburg has stated that the European people will not stop until the Russian Bear is evicted from Europe and banished to the tundra of Siberia. As the European Empire’s Imperial Armed Forces entered Poland, the Kremlin simultaneously declared war on the European Security Pact to liberate its brotherly continent from a new form of Imperialism.\n\nThe World holds its breath as the two behemoths fight over the very existence of the continent."
+ Habsburg_news.1.a: "Onwards"
+ 
+ Habsburg_news.2.t: "Victory Day"
+ Habsburg_news.2.d: "After months of bloody fighting, Europe, united under the Habsburg banner, finally forced Russia to capitulate. The Russian army's surrender condemned virtually the entire European part of the country to joining a united Europe, which provoked a mixed reaction among local residents – some saw the new government as a savior for the country, while others saw it as merely a tyranny in a new guise. Nevertheless, some pro-Russian politicians publicly declared their willingness to cooperate with the Habsburg government, believing that "the aspirations of a united Europe to develop traditionalist conservative values ​​deserve respect." European officials, meanwhile, were tasked with deciding on the formation of a new government in Western Russia and combating potential anti-European separatism."
+ Habsburg_news.2.a: "United under the Crown at last."
+ 
+ Habsburg_news.3.t: "Karl von Habsburg elected President of the European Union"
+ Habsburg_news.3.d: "The newly federalized European Union has concluded its first elections for its head of state. The victor was Karl von Habsburg, an Austrian conservative politician, head of both the International Paneuropean Union and the House of Habsburg-Lorraine.\n\nFormerly a member of the Austrian Volkspartei, Karl Habsburg was a fierce advocate of Pan-europeanism and christian democracy, wanting to preserve the heritage of Europe as a continent and protect it from foreign threats. The recent defeat of the combined forces of NATO against the Russians have sparked a large political movement that took over large parts of Europe, seeking to unite it under a single entity. Habsburg rose as the leader of the conservative groups of this movement, securing a lot of support from his reputation as a respectable politician and the head of a former royal dynasty that has already ruled many parts of Europe centuries ago.\n\nSome people fear the results of these elections might become the foundations of the return of the Ancient Regime in some way, creating an Empire that would clash with the EU's largely liberal principles, although Karl has shown himself to have a lot of respect towards Europe's democratic institutions, swearing to defend them against any future Russian aggression."
+ Habsburg_news.3.a: "This feels oddly fitting..."
+ 
+ Habsburg_news.4.t: "Coronation of Karl II of Europe"
+ Habsburg_news.4.d: "Confirming multiple suspicions yet still surprising everyone, the European Parliament has voted to dissolve the presidency, replacing it with the title of Emperor and re-establishing the European Union as the European Empire.\nKarl von Habsburg was crowned as Karl II of Europe in St. Stephen's Cathedral in Vienna, in a grand ceremony in which MEPs, military generals, foreign officials and a large crowd of both supporters and protesters were present. The European Empire will maintain its democratic system as a constitutional monarchy, allowing the Emperor to have some power while maintaining the other branches of government. This comes after the unveiling of an plot created by multiple generals from the European Army and various conservative MEPs who planned to restore the monarchy, despite facing opposition from Volt Europa and other liberal parties in parliament. They then agreed to the proposal after being promised that the democratic institutions of Europe would remain intact under the new monarchy.\nThis marks the beginning of a very important chapter in European history. For the first time ever since the fall of the Roman Empire, most of the continent has been united under a single monarch, consolidating an empire that stands on top of its long gone adversaries from previous centuries."
+ Habsburg_news.4.a: "Of course they did it."
+ 
+ Habsburg_news.5.t: "Freedom Front of the Middle East"
+ Habsburg_news.5.d: "Breaking News\n\nThis just in, the nations of the Middle East and North Africa have put aside their differences, expanding the unnamed \"Arab-Israeli Alliance\" into the \"Middle East Defense Pact\", out of fears of European aggression.\n\nThe mobilization of thousands of troops to the Syrian, Iraqi, Iranian, Tunisian and Moroccan borders has already been reported, and rumors of skirmishes on the Turkish border have been flown around.\n\nIt seems that these HERETICS don't quite understand how doomed they are. We will retake Jerusalem, no matter the cost. We will burn and stone these ingrates, bomb their \"holy\" city of Mecca, and push them all the way to the Sub-Sahara.\n\n Their actions against the West have condemned them to death. You burn our cities, take our jobs, hurt our people, and destroy our land. We will respond with equal kindness.\n\nThis is our final crusade, you better PRAY that your \"God\" looks at you with enough pity to save you. We are sick of the tainting of our land, and we are finally coming to take it back."
+ Habsburg_news.5.a: "This is the Welt, signing off."
+
+ Habsburg_news.6.t: "European Forces flood into the Middle East"
+ Habsburg_news.6.d: "Imperial High Command announced this dawn that the European Air Fleets have commenced coordinated strikes upon strategic targets across the Middle East, marking the beginning of what is being called the final crusade. From the Alps to the Adriatic, citizens watched as columns of European jets roared into the sky, delivering precise blows against installations that threatened the peace and prosperity of the Empire.\n\nSimultaneously, ground forces have secured key footholds and liberated vital crossroads towns, establishing a bulwark against hostile forces that have long cast shadows over Europe's borders. Europe's troops advance with resolve and honor under the imperial standard, committed to bringing an end to centuries of strife and ushering in an era of lasting security for all Europe's people."
+ Habsburg_news.6.a: "Oh Goodness"
+
+##factions
+ Middle_East_freedom_front: "Freedom Front of the Middle East"
+ 
+##Tooltips
+ GER_propaganda_decisions_tt: "§YThis Focus Will Unlock Decisions to Improve our Nation.§!"
+ GER_treaty_of_brussels_tt: "§YWe Shall Rewrite the constitution to Permanently Restore the Monarchy and Restore the Titles of the Previously Deposed Nobles.§!"
+ GER_corpo_leadership_tt: "§YWe Shall Institute a Fedualist Style of Workplace Practice.§!"
+ GER_oath_of_loyalty_tt: "§YWe Shall Now Officially Assume Total Command of the European Army.§!"
+ GER_utrasarvikingurl_tt: "§YWe Will Fully Dismantle Corporate Overreach, And Split up the Industries Amongst the Nobles.§!"
+ GER_break_down_national_barrier_tt: "§YWe Will Push European Nationalist Propaganda.§!"
+ GER_final_crusade_tt: "§YWe Shall Launch the Final Crusade.§!"
+ GER_restore_euro_centric_order_tt: "§YWith this the European Order has been Secured. Thanks for Playing - TFX Developers§!"
+ GER_finish_the_poltical_tree_tt: "§YWe Need to Sort out the Poltical Situation First.§!"
+
+ #Misc
+ TFX_lamour_toujours: "Gigi D'Agostino - L'amour Toujours (Small Mix)\n\n\n\n\n\n£GFX_TFX_lamour_toujours\n\n\n\n\n\n\n"
+ TFX_irgendwie: "Nena - Irgendwie Irgendwo Irgendwann\n\n\n\n\n\n£GFX_TFX_irgendwie\n\n\n\n\n\n\n"
+ TFX_howling_at_the_moon: "Ramones - Howling at the Moon (Sha-La-La)\n\n\n\n\n\n£GFX_TFX_howling_at_the_moon\n\n\n\n\n\n\n"
+ TFX_21stCentury: "Green Day - 21st Century Breakdown\n\n\n\n\n\n£GFX_TFR_21st\n\n\n\n\n\n\n"
+ Victory_of_the_habsburg_empire: "The §CEuropean Empire§! has won the §YSecond European War§!."
+ GER_middle_east_dead: "§RThe Final Crusade is concluded.§!"
+ 
+ ##infection
+ GER_mass_infection_dynamic: "Neonihilism"
+ GER_mass_infection_dynamic_desc: "The people of Europe are beginning to experience what many sociologists and psychologists refer to as the Great European Anomie. The COVID-19 pandemic and the recent defeat to the Russians in the European War have left many shattered in their social bonds between themselves and others. What we once thought were strong core European beliefs in Western institutions have been left broken and laid to waste. Citizens no longer feel they know what is right or wrong, and communities are experiencing a wave of cases regarding depression, nihilism, and uncertainty. Families are left to bury their dead with nothing to show but broken souls. This disease of nihilism will continue to negatively affect our new European Union if we do not take the steps to resolve it."
+ 
+ GER_habsburg_infection_decisions: "Neonihilism"
+ GER_habsburg_infection_decisions_desc: "\n\n\n\n\n£GER_TFX_infection_banner\n\n\n\n\n\n\n\nThe Great European Anomie is spreading fast, and it is paralyzing our nation. As reports come in of people ending their lives, rising unemployment numbers, and growing isolation in communities, there is no denying that this will further devastate the European Union more than what the Russians have inflicted. The nihilism is cementing itself into Europe's children, and it is increasingly gaining strength despite the many efforts of our health sector to reverse the damage. This so-called "nihilistic resistance" is now our greatest public health crisis since the COVID-19 pandemic, and if not properly dealt with, our nation will be too mentally broken to face any potential existential threat to the union."
+ GER_infection_timer_decisions_tt: "It Spreads"
+ GER_infection_decisions_tt: "Contain or Die"
+ 
+ GER_combat_infection_mission: "The Neonihilism Rhetoric Gains Strenth"
+ GER_combat_infection_decision: "Contain the Rhetoric"
+ ##infection events
+ habsburg_infection.1.t: "The Witch Hunt"
+ habsburg_infection.1.d: "Where is the Europe we were born into?\n\nDefeat in the war with the Russians gave a green light to those we boycotted at every election. Disunited, broken by shared grief, we didn't notice how the wolf had already donned sheep's clothing.\n\nIs this the kind of shepherd Europe needs? Those who hoped that conservative hypocrisy had sunk into oblivion… gave up too soon. They want to deprive us of the values ​​for which soldiers died in the trenches. They twist concepts in our minds, saying that "freedom" is not worth living for.\n\nWhat do they want to give us in return? A slave collar called "spirituality"? Will we become like our main enemy?A new normal in Europe.\n\nCruelty. Submission. Hatred.\n\nThis is not the fate we wish for our children."
+ habsburg_infection.1.a: "Pan Europa… is showing its first cracks."
+ 
+ habsburg_infection.2.t: "Change, change, change"
+ habsburg_infection.2.d: "Henry was so utterly bored, to the point it was driving him mad.\n\nHe liked partaking in his culture, don't get him wrong. The Cornish language, culture, and even the ethnicity had almost been entirely wiped off the face of the Earth by British arrogance, a quiet genocide that was allowed to continue all the way into the 2000s. But he just feels like there should be MORE.\n\nThe same processes, the same actions, the same everything day after day, it's making him sick.\n\nHe's even starting to hate his own language. Hardly anyone can understand him outside of that stupid fucking peninsula.\n\nHe has so many ideas, yet no one to share it with, so many feelings yet no one to vent to, so much anger, yet no outlet to express it. So, he would walk to the bathroom, his breathing heavy and shaky.\n\nHenry stared at himself in the mirror, disgusted at what looked back. Bags under his eyes, messy beard, unkempt hair. He clearly wasn't taking care of himself, and in a fit of hatred, he would punch the reflection, shatter the illusion.\n\nHe would regret it instantly, yelping in pain as he felt the glass pierce his skin. God, why is he so fucking stupid?\n\nHenry would shamefully and slowly pull the glass out of his hand and wrap it in bandages. Is this really what he's become? Lashing out due to the sheer monotony his life has suddenly become??\n\nIt doesn't matter right now, as he would slowly shuffle out of the room to try and sleep away the madness."
+ habsburg_infection.2.a: "Is this really what life should be?"
+ 
+ habsburg_infection.3.t: "The Big Empty"
+ habsburg_infection.3.d: "Told to listen. Listen to your leaders, listen to the church, listen to the lord.\n\nThere was once a time when you had dreams. You moved out, wandered about, settling into the world. Now you can barely remember what those days were like, yet you often find yourself reminiscing about them. A vivid scent of freedom filled your hours daydreaming while slaving away.\n\nFollow the rules. Rules of law, rules of man, rules of god.\n\nNumb words, repeated over and over, by the teacher, the nurturer, by the reporter, the informer, by the judiciary and the enforcer.\n\nWe fell in line, marched in unison, towards our doom."
+ habsburg_infection.3.a: "Fallin’ farther"
+ 
+ habsburg_infection.4.t: "The Quiet Sermon"
+ habsburg_infection.4.d: "The television flickered softly in the corner of the room. Henry had not meant to turn it on. It was simply there, murmuring quietly to itself while rain tapped steadily against the window of his small flat.\n\nOn the screen, a priest stood before a wide marble altar somewhere in Vienna. His robes hung in perfect lines beneath the cathedral lights. Behind him, the blue banner of the Union hung beside a golden cross. Henry leaned back into the sofa and watched.\n\nThe priest spoke calmly about renewal. About unity. About returning Europe to its “true spiritual foundations.” The war had shaken the continent, he said, but suffering always carried meaning. From suffering came purification. The audience applauded.\n\nHenry rubbed the bandaged hand resting in his lap. The wound from the shattered mirror still throbbed faintly beneath the gauze. He could not remember when everything had begun to feel so suffocating.\n\nEverywhere there were sermons now. Politicians spoke about duty. Commentators spoke about faith. Posters on tram stops called for a moral revival of Europe.\n\nYet nothing in his own life had changed. The same grey mornings. The same empty conversations. The same dull ache that followed him through each day.\n\nThe priest continued speaking on the television. He talked about obedience. About purpose. About the need for young Europeans to rediscover discipline and spiritual strength.\n\nHenry stared at the screen for a long moment.\n\nThen he laughed. It was not loud. It was not bitter. Just tired.\n\nThey spoke about purpose as if it could simply be handed down like a sermon. As if people like him were empty spaces waiting to be filled with meaning.\n\nThe broadcast ended with the European anthem. Henry reached forward and switched the television off.\n\nThe flat fell silent again.\n\nFor a while he simply sat there, listening to the rain against the window.\n\nIf this was the new Europe they were building, he wondered quietly, where exactly someone like him was meant to fit."
+ habsburg_infection.4.a: "Maybe the world has already moved on without me."
+ 
+ habsburg_infection.5.t: "The Weight of Silence"
+ habsburg_infection.5.d: "Henry left the television off the next morning.\n\nThe silence inside the flat lingered longer than usual, heavy and unmoving. Outside, the sky hung low over the town, a dull blanket of grey pressing against the rooftops. Rain had passed during the night, leaving the pavement dark and reflective beneath the streetlamps that had not yet switched off.\n\nHe moved slowly through the kitchen, making coffee without really thinking about it. The kettle clicked, steam rising briefly before disappearing into the cool air. When he took a sip, it tasted the same as always. Bitter. Familiar.\n\nFor a moment he wondered why everything else in his life seemed to have changed so much when the smallest things remained exactly the same.\n\nHis bandaged hand throbbed faintly as he leaned against the counter. The cut from the broken mirror was healing, but slowly. The skin beneath the gauze still felt tight, irritated every time he flexed his fingers.\n\nHe pulled the curtain back and looked out at the street.\n\nA few people passed by, walking with that quiet determination people had adopted lately. Heads down. Conversations are short. Posters hung from the lampposts now, bright and official, announcing new programs, new speeches, new promises about Europe's renewal.\n\nFaith. Discipline. Unity. The same words everywhere.\n\nHenry watched a tram pass at the end of the street. Through the windows he could see passengers sitting silently, spaced apart from one another, their faces lit faintly by their phones.\n\nThe city looked the same as it had a year ago. But something inside it had shifted.\n\nHe finished the coffee and left the mug on the counter before sitting down at the small desk near the window. His laptop screen blinked awake. Messages from work, articles, commentary. Endless discussions about Europe's direction, the Church's new partnership with the Union, the restoration of order after the war.\n\nEveryone seemed to be speaking with certainty now. Henry scrolled for a while before closing the screen again. He did not feel angry anymore.\n\nThat had passed sometime during the night.\n\nWhat remained was something quieter. A dull emptiness that sat somewhere between his ribs and refused to move.\n\nHe leaned back in the chair and stared at the ceiling.\n\nSomewhere beyond the clouds, politicians were speaking about the future of Europe. Priests were preaching about purpose and sacrifice. Leaders were drawing new maps for a continent that had just survived a war.\n\nBut down here, in this small flat on the edge of a quiet street, none of it seemed to reach him.\n\nHenry rubbed his eyes and let out a slow breath. If this was the new world they were building, he thought, it had been constructed without asking people like him what they needed from it.\n\nAnd perhaps that was the point.\n\nOutside, the clouds shifted slightly, letting a pale strip of sunlight fall across the empty street.\n\nHenry did not notice.\n\nHe was still staring at the ceiling, listening to the quiet, wondering how long a person could exist like this before something inside them finally gave way."
+ habsburg_infection.5.a: "Maybe this is all life is now."
+ 
+ ####gamerules
+ The_GER_Genuine_Conspiracy_Theories_Habsburg_Emperor_TXT: "§BThe Empire Returns§!"
+ The_GER_Genuine_Conspiracy_Theories_Habsburg_Emperor_TXT_DESC: "You like the §BHRE§!!?.\nYEEES §HKIIING§!!\nYou like the §BHabsburgs§!!?\nYEEES §HKIIING!§!\n\n\n\n\n\n£GFX_GER_TFX_game_rule_banner\n\n\n\n\n\n-------------------------------------""

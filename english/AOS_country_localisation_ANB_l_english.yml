@@ -1,0 +1,48 @@
+﻿l_english:
+ #Focuses
+ #-Civil War
+ #-Unification
+
+ #Ideas
+
+ #Decision Categories
+
+ #Missions
+
+ #Decisions
+
+ #BOP
+ 
+ #Country Flag
+ 
+ #Tooltips
+
+ #Faction
+ 
+ #Parties
+ ANB_national_socialist_party: "§ROUTLAWED§!"
+ ANB_national_socialist_party_long: "§ROUTLAWED§!"
+ ANB_fascist_party: "§ROUTLAWED§!"
+ ANB_fascist_party_long: "§ROUTLAWED§!"
+ ANB_nationalist_party: "ENB"
+ ANB_nationalist_party_long: "Brazilian Black Army"
+ ANB_authoritarian_democrat_party: "§ROUTLAWED§!"
+ ANB_authoritarian_democrat_party_long: "§ROUTLAWED§!"
+ ANB_conservative_party: "§ROUTLAWED§!"
+ ANB_conservative_party_long: "§ROUTLAWED§!"
+ ANB_market_liberal_party: "§ROUTLAWED§!"
+ ANB_market_liberal_party_long: "§ROUTLAWED§!"
+ ANB_social_liberal_party: "§ROUTLAWED§!"
+ ANB_social_liberal_party_long: "§ROUTLAWED§!"
+ ANB_social_democrat_party: "§ROUTLAWED§!"
+ ANB_social_democrat_party_long: "§ROUTLAWED§!"
+ ANB_libertarian_socialist_party: "CAB"
+ ANB_libertarian_socialist_party_long: "Brazilian Anarchist Coordination"
+ ANB_communist_party: "§ROUTLAWED§!"
+ ANB_communist_party_long: "§ROUTLAWED§!"
+ ANB_totalitarian_socialist_party: "§ROUTLAWED§!"
+ ANB_totalitarian_socialist_party_long: "§ROUTLAWED§!"
+
+ #Country
+ #Summary
+ #Events

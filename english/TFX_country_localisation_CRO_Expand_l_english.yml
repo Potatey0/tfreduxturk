@@ -1,0 +1,17 @@
+﻿l_english:
+
+ #Country
+ CRO_country_summary: "§YCountry Summary§!:\ntest"
+ CRO_country_paths: "\n\n\n§YCountry Paths§!:\n§B - plenki path (HDZ)§!\n§R - milanović path (SDP)§!\n§8 - Vit Jedlička (Liberland)§!"
+ CRO_country_other: "\n\n\n§YTips and Tricks:§!\n\"Give me 100 000 Croatian soldiers and I will conquer the world.\" - Napoleon Bonaparte"
+
+#Characters
+CRO_Ivo_Raffanelli: "Ivo Raffanelli"
+CRO_Predrag_Stipanovic: "Predrag Stipanović"
+CRO_Robert_Hranj: "Robert Hranj"
+
+#Tooltips
+CRO_election_SDP_win: "SDP has Won the Presidential Election"
+CRO_election_HDZ_win: "HDZ has Won the Presidential Election"
+Milanovic_Becomes_President_tt: "§RZoran Milanović will be inaugurated as the President of Croatia§!"
+Kolinda_Becomes_President_tt: "§BKolinda Grabar-Kitarović will be inaugurated as the President of Croatia§!"

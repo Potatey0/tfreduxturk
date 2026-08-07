@@ -1,0 +1,41 @@
+﻿l_english:
+ #Focuses
+ #Parties
+ PCB_national_socialist_party: "§ROUTLAWED§!"
+ PCB_national_socialist_party_long: "§ROUTLAWED§!"
+ PCB_fascist_party: "§ROUTLAWED§!"
+ PCB_fascist_party_long: "§ROUTLAWED§!"
+ PCB_nationalist_party: "§ROUTLAWED§!"
+ PCB_nationalist_party_long: "§ROUTLAWED§!"
+ PCB_authoritarian_democrat_party: "§ROUTLAWED§!"
+ PCB_authoritarian_democrat_party_long: "§ROUTLAWED§!"
+ PCB_conservative_party: "§ROUTLAWED§!"
+ PCB_conservative_party_long: "§ROUTLAWED§!"
+ PCB_market_liberal_party: "§ROUTLAWED§!"
+ PCB_market_liberal_party_long: "§ROUTLAWED§!" 
+ PCB_social_liberal_party: "§ROUTLAWED§!"
+ PCB_social_liberal_party_long: "§ROUTLAWED§!"
+ PCB_social_democrat_party: "§ROUTLAWED§!"
+ PCB_social_democrat_party_long: "§ROUTLAWED§!"
+ PCB_libertarian_socialist_party: "P.C.B (R)"
+ PCB_libertarian_socialist_party_long: "Communist Party of Brazil (Revisionists)" 
+ PCB_communist_party: "P.C.B" 
+ PCB_communist_party_long: "Communist Party of Brazil"
+ PCB_totalitarian_socialist_party: "P.C.B (FV)"
+ PCB_totalitarian_socialist_party_long: "Communist Party of Brazil - Red Front"
+
+ PCB_nationalist_party_army: "EPB"
+ PCB_nationalist_party_army_long: "People's Army of Brazil"
+ #Country
+ #Summary
+ #Events
+ PCB.1.t: "Civil War Intro Event"
+ PCB.1.d: ""
+ PCB.1.a: "Libertação do Proletariado começa agora"
+ PCB.2.t: "[PCB.GetNameDefCap] Calls For Us!"
+ PCB.2.d: ""
+ PCB.2.a: "Join them"
+ PCB.2.b: "Refuse"
+ PCB.3.t: "The Siege of Porto Velho Ends"
+ PCB.3.d: "Porto Velho has fallen. The governor and his cronies left the city a few weeks ago, when the army under the command of the Brazilian Communist Party (P.C.B) surrounded the region. Party flags were hastily displayed on overpasses at the city's entrance, and councils under its leadership had already been formed days before the fall, thanks to the party's influence, or which facilitated the army's entry without significant resistance. However, fierce battles occurred in rural areas, resulting in the deaths of many men. Upon entering the city, the party soldiers were not well received. The propaganda campaign was met with fear among the working classes, and the inhabitants were apprehensive. However, signs of normalization emerged: after a few days, local businesses, hospitals, and gas stations ceased operations. Classes were suspended indefinitely, and the situation led the party to reorganize the metropolis."
+ PCB.3.a: "But the real question is: are they going to take my cracked Motorola phone?"

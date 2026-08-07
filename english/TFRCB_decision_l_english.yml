@@ -1,0 +1,41 @@
+﻿l_english:
+ TFRCB_difficulty_cheat_category: "§HTFR Debug Summoner§!"
+ TFRCB_difficulty_cheat_switch_country: "Target: [Root.GetTFRCB_difficulty_cheatTargetCountry] §7(Index: [?TFRCB_difficulty_cheat_country_index])§!"
+ TFRCB_difficulty_cheat_switch_amount: "Amount: [Root.GetTFRCB_difficulty_cheatAmount] §7(Index: [?TFRCB_difficulty_cheat_amount_index])§!"
+ TFRCB_difficulty_cheat_switch_type: "Type: [Root.GetTFRCB_difficulty_cheatType] §7(Index: [?TFRCB_difficulty_cheat_type_index])§!"
+ TFRCB_difficulty_cheat_recruit_action: "§GRecruit Units§!"
+
+ # Debug Messages (Appear as notifications)
+ TFRCB_DEBUG_COUNTRY_CHANGE: "§PSwitching to Index: [?TFRCB_difficulty_cheat_country_index]§!"
+ TFRCB_DEBUG_AMT_CHANGE: "§PSetting Amount to: [?TFRCB_difficulty_cheat_amount_index]§!"
+ TFRCB_DEBUG_TYPE_CHANGE: "§PSetting Type to: [?TFRCB_difficulty_cheat_type_index]§!"
+ TFRCB_DEBUG_RECRUIT_START: "§WAttempting recruitment for Index: [?TFRCB_difficulty_cheat_country_index]§!"
+ TFRCB_DEBUG_RECRUIT_SUCCESS: "§GSUCCESS: Units summoned for AI [Target.GetTag]§!"
+ TFRCB_DEBUG_RECRUIT_FAIL: "§RFAIL: Target is Human, Dead, or Landless§!"
+
+ TFRCB_difficulty_cheat_TAG_PRC: "§Y[PRC.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_FRA: "§Y[FRA.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_GER: "§Y[GER.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_JAP: "§Y[JAP.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_SOV: "§Y[SOV.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_USB: "§Y[USB.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_USC: "§Y[USC.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_APA: "§Y[APA.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_NSM: "§Y[NSM.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_PTF: "§Y[PTF.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_ATW: "§Y[ATW.GetNameDef]§!"
+ TFRCB_difficulty_cheat_TAG_NONE: "Select Country to Spawn..."
+ 
+ TFRCB_difficulty_cheat_AMT_1: "§G1§!"
+ TFRCB_difficulty_cheat_AMT_2: "§Y2§!"
+ TFRCB_difficulty_cheat_AMT_5: "§R5§!"
+ 
+ TFRCB_difficulty_cheat_TYPE_A: "§GA (N.G. Brigade)§!"
+ TFRCB_difficulty_cheat_TYPE_B: "§YB (Brigade)§!"
+ TFRCB_difficulty_cheat_TYPE_C: "§RC (Reinforced Division)§!"
+ 
+ ##building fix
+ TFX_BUILDINGS.1.t: "Building Fix"
+ TFX_BUILDINGS.1.d: "Do you want the new building slots enabled?, this will also unlock the urbanization mechanic."
+ TFX_BUILDINGS.1.a: "Yes"
+ TFX_BUILDINGS.1.b: "No"
